@@ -1,0 +1,5739 @@
+{
+ "label": "PakAddress v2 GGUF Q4_K_M, laptop CPU i5-12450H, 8 threads",
+ "set": "test_real",
+ "n": 317,
+ "scores": {
+  "n": 317,
+  "valid_json": 1.0,
+  "admin_exact": 0.6561514195583596,
+  "all_exact": 0.5899053627760252,
+  "house_acc": 0.9968454258675079,
+  "street_acc": 0.9936908517350158,
+  "area_acc": 0.8675078864353313,
+  "city_acc": 0.7854889589905363,
+  "tehsil_acc": 0.9747634069400631,
+  "district_acc": 0.7854889589905363,
+  "province_acc": 0.8927444794952681,
+  "landmark_acc": 0.9716088328075709,
+  "area_f1": 0.6323239328093696,
+  "landmark_f1": 0.45833333333333337
+ },
+ "latency_s": {
+  "mean": 2.4412175322932774,
+  "p50": 2.406160593032837,
+  "p95": 2.835749864578247
+ },
+ "gen_tokens_per_s": 24.59330485051524,
+ "machine": {
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel"
+ },
+ "outputs": [
+  {
+   "id": "T000",
+   "text": "Inayat killi tribal district bajuar",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Inayat Kili\", \"tehsil\": null, \"district\": \"Bajaur\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T001",
+   "text": "Mohlanwal multan road lahore",
+   "output": "{\"house\": null, \"street\": \"Multan Road\", \"area\": null, \"city\": \"Mohlanwal\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T002",
+   "text": "Jahanian",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Jahanian\", \"tehsil\": null, \"district\": \"Khanewal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T003",
+   "text": "Katlrachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Katlari\", \"tehsil\": null, \"district\": \"Swat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T004",
+   "text": "Dera Murad Jamali Nassirabad Balochistan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dera Murad Jamali\", \"tehsil\": null, \"district\": \"Nassirabad\", \"province\": \"Balochistan\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T005",
+   "text": "Lahore, PK",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T006",
+   "text": "Seem Afzalpur mirpur ajk",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Seem Afzalpur\", \"tehsil\": null, \"district\": null, \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T007",
+   "text": "Daska, Distt. Sialkot",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Daska\", \"tehsil\": null, \"district\": \"Sialkot\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T008",
+   "text": "city alpuri disttric shangla",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Alpuri\", \"tehsil\": null, \"district\": \"Shangla\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T009",
+   "text": "Village shukhdara tehsil matta district swat",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Shukhdara\", \"tehsil\": \"Matta\", \"district\": \"Swat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T010",
+   "text": "south waziristan Tehsil sarwakai village chagmalai",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chagmalai\", \"tehsil\": \"Sarwakai\", \"district\": \"South Waziristan\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T011",
+   "text": "G-1 Sector, Mirpur",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Sector G-1\", \"city\": \"Mirpur\", \"tehsil\": null, \"district\": \"Mirpur\", \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T012",
+   "text": "tehsil sadiqabad district Rahim Yar Khan chak no 180p",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chak 180P\", \"tehsil\": \"Sadiqabad\", \"district\": \"Rahim Yar Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T013",
+   "text": "Kotbucks",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kot Bools\", \"tehsil\": null, \"district\": \"Kot Addu\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T014",
+   "text": "City Warburton DIST nenkana saab",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Warburton\", \"tehsil\": null, \"district\": \"Nankana Sahib\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T015",
+   "text": "Block-C, Multi Gardens, Islamabad.",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Multi Gardens Block C\", \"city\": \"Islamabad\", \"tehsil\": null, \"district\": \"Islamabad\", \"province\": \"Islamabad Capital Territory\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T016",
+   "text": "District Mianwali Tehseel piplan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Piplan\", \"tehsil\": \"Piplan\", \"district\": \"Mianwali\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T017",
+   "text": "Pattoki",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Pattoki\", \"tehsil\": null, \"district\": \"Dera Ismail Khan\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T018",
+   "text": "Islamabd",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Islamabad\", \"tehsil\": null, \"district\": \"Islamabad\", \"province\": \"Islamabad Capital Territory\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T019",
+   "text": "Jabanian distric khanewal",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Jabanian\", \"tehsil\": null, \"district\": \"Khanewal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T020",
+   "text": "Ghotki / Daharki",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Daharki\", \"tehsil\": null, \"district\": \"Ghotki\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T021",
+   "text": "Peshawar Gulbahar no.1",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Gulbahar Phase 1\", \"city\": \"Peshawar\", \"tehsil\": null, \"district\": \"Peshawar\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T022",
+   "text": "Arbab rod madni street",
+   "output": "{\"house\": null, \"street\": \"Arbab Road\", \"area\": null, \"city\": \"Mandi Bahauddin\", \"tehsil\": null, \"district\": \"Mandi Bahauddin\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T023",
+   "text": "قصور",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Quazur\", \"tehsil\": null, \"district\": \"Peshawar\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T024",
+   "text": "North Nazimabad Karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"North Nazimabad\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Karachi Central\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T025",
+   "text": "Khanpur, distt. Rahim yar khan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Khanpur\", \"tehsil\": null, \"district\": \"Rahim Yar Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T026",
+   "text": "jhang sadar",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Jhang Sadr\", \"tehsil\": null, \"district\": \"Jhang\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T027",
+   "text": "Shah Rukn-e-Alam Colony, Multan",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Shah Rukn-e-Alam Colony\", \"city\": \"Multan\", \"tehsil\": null, \"district\": \"Multan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T028",
+   "text": "NewKarachi Town/ Karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"New Karachi Town\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Karachi Central\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T029",
+   "text": "Alpuri",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Alpuri\", \"tehsil\": null, \"district\": \"Shangla\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T030",
+   "text": "Gulshan Iqbal block 10 karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Gulshan Iqbal Block 10\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Karachi Central\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T031",
+   "text": "Chakdara, Adenzai , Lower Dir",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chakdara\", \"tehsil\": null, \"district\": \"Lower Dir\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T032",
+   "text": "Khan Bela City.",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Khanbela\", \"tehsil\": null, \"district\": \"Rawalpindi\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T033",
+   "text": "Sukkur City",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Sukkur\", \"tehsil\": null, \"district\": \"Sukkur\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T034",
+   "text": "Pm house Muzaffarabad azad kashmir",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"P.M. House\", \"city\": \"Muzaffarabad\", \"tehsil\": null, \"district\": \"Muzaffarabad\", \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T035",
+   "text": "Toba Tek Singh",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Toba Tek Singh\", \"tehsil\": null, \"district\": \"Toba Tek Singh\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T036",
+   "text": "Karachi North nazmabad town",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Nazmabad Town\", \"city\": \"Karachi North\", \"tehsil\": null, \"district\": \"Karachi North\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T037",
+   "text": "Dholka akriawal tehsil and district Jhang",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dholka Akriawal\", \"tehsil\": \"Dholka Akriawal\", \"district\": \"Jhang\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": false,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T038",
+   "text": "Kasur Punjab",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kasur\", \"tehsil\": null, \"district\": \"Kasur\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T039",
+   "text": "serla bhimber",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Serla\", \"tehsil\": null, \"district\": \"Bhimber\", \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T040",
+   "text": "kamoke distt gujranwala",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kamoke\", \"tehsil\": null, \"district\": \"Gujranwala\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T041",
+   "text": "دیر پاین",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dera Panah\", \"tehsil\": null, \"district\": \"Dera Ismail Khan\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T042",
+   "text": "Kot Radha Kishan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kot Radha Kishan\", \"tehsil\": null, \"district\": \"Sialkot\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T043",
+   "text": "Kpk",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": null, \"tehsil\": null, \"district\": null, \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T044",
+   "text": "Gulraiz Housing society Rawalpindi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Gulraiz Housing Society\", \"city\": \"Rawalpindi\", \"tehsil\": null, \"district\": \"Rawalpindi\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T045",
+   "text": "Qasimabad Hyderabada",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Qasimabad\", \"city\": \"Hyderabad\", \"tehsil\": null, \"district\": \"Hyderabad\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T046",
+   "text": "District mansehra City shinkiari",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Shinkiari\", \"tehsil\": null, \"district\": \"Mansehra\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T047",
+   "text": "Adda zakheera(Dunya Pur)",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Adda Zakheera\", \"tehsil\": null, \"district\": \"Dunyapur\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T048",
+   "text": "Manshera",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Manshera\", \"tehsil\": null, \"district\": \"Manshera\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T049",
+   "text": "Usta Muhammad District JAFFERABAD",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Usta Muhammad\", \"tehsil\": null, \"district\": \"Jaffarabad\", \"province\": \"Balochistan\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T050",
+   "text": "Quetta / Satellite town",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Satellite Town\", \"city\": \"Quetta\", \"tehsil\": null, \"district\": \"Quetta\", \"province\": \"Balochistan\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T051",
+   "text": "Alipurchatha",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Alipur Chatha\", \"tehsil\": null, \"district\": \"Sheikhupura\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T052",
+   "text": "City shorkot cantt distt: Jhang",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Shorkot\", \"tehsil\": null, \"district\": \"Jhang\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T053",
+   "text": "P.I.B. Colony, Karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"P.I.B. Colony\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": null, \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T054",
+   "text": "Samundari, Faisalabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Samundari\", \"city\": \"Faisalabad\", \"tehsil\": null, \"district\": \"Faisalabad\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T055",
+   "text": "Jhang, punjab",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Jhang\", \"tehsil\": null, \"district\": \"Jhang\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T056",
+   "text": "Tariq Road Karaci",
+   "output": "{\"house\": null, \"street\": \"Tariq Road\", \"area\": null, \"city\": \"Karachi\", \"tehsil\": null, \"district\": null, \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T057",
+   "text": "Qasba Gujrat",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Qasba\", \"tehsil\": null, \"district\": \"Gujrat\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T058",
+   "text": "JAHANIAN DISTRICT KHANEWAL",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Jahanian\", \"tehsil\": null, \"district\": \"Khanewal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T059",
+   "text": "Ali town adyala road rawalpindi.",
+   "output": "{\"house\": null, \"street\": \"Adyala Road\", \"area\": \"Ali Town\", \"city\": \"Rawalpindi\", \"tehsil\": null, \"district\": \"Rawalpindi\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T060",
+   "text": "P/O Hujra Shah Muqeem",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Hujra Shah Muqeem\", \"tehsil\": null, \"district\": \"Okara\", \"province\": \"Punjab\", \"landmark\": \"Post Office Hujra Shah Muqeem\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T061",
+   "text": "TEH KABIRWALA DISTT KHANEWAL",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kabirwala\", \"tehsil\": \"Kabirwala\", \"district\": \"Khanewal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T062",
+   "text": "Sakhi sarwar District dera ghazi khan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Sakhi Sarwar\", \"tehsil\": null, \"district\": \"Dera Ghazi Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T063",
+   "text": "PARACHA COLONY SHAHDARA TOWN lahore",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Paracha Colony Shadara Town\", \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T064",
+   "text": "House no C-149 phase 1 first floor p i a society karachi near johar thanq",
+   "output": "{\"house\": \"House C-149\", \"street\": null, \"area\": \"First Floor Phase 1\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Karachi West\", \"province\": \"Sindh\", \"landmark\": \"Near Johar Town\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": false
+   }
+  },
+  {
+   "id": "T065",
+   "text": "Nangal sahdan Muridke",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Nangal Shadan\", \"tehsil\": null, \"district\": \"Sheikhupura\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T066",
+   "text": "Nushki",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Nushki\", \"tehsil\": null, \"district\": \"Nushki\", \"province\": \"Balochistan\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T067",
+   "text": "Tanndo allah yar",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Tanndo Allah Yar\", \"tehsil\": null, \"district\": \"Qila Saifullah\", \"province\": \"Balochistan\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T068",
+   "text": "City Mardan village mayar",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Mardan\", \"tehsil\": null, \"district\": \"Mardan\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T069",
+   "text": "DGK",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dera Ghazi Khan\", \"tehsil\": null, \"district\": \"Dera Ghazi Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T071",
+   "text": "Orangi town sec,no:10 afridi coloney krachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Orangi Town Sector 10\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Karachi West\", \"province\": \"Sindh\", \"landmark\": \"Afridi Colony\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": false
+   }
+  },
+  {
+   "id": "T072",
+   "text": "Hazro, Dist. Attock",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Hazro\", \"tehsil\": null, \"district\": \"Attock\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T073",
+   "text": "Chunian Kasur",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chunian\", \"tehsil\": null, \"district\": \"Kasur\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T074",
+   "text": "Mohallah Sultaniya Tehsil Pahar Pur district Dera ismail khan khan kpk.",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Mohallah Sultaniya\", \"tehsil\": \"Paharpur\", \"district\": \"Dera Ismail Khan\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T075",
+   "text": "District Bahawalnagar thsil fort Abbas",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Fort Abbas\", \"tehsil\": \"Fort Abbas\", \"district\": \"Bahawalnagar\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T076",
+   "text": "District Naushahro feroze City, Bhiria Road",
+   "output": "{\"house\": null, \"street\": \"Bhiria Road\", \"area\": null, \"city\": \"Naushahro Feroze\", \"tehsil\": null, \"district\": \"Naushahro Feroze\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T077",
+   "text": "Hattar industrial estate district haripur kpk",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Hattar Industrial Estate\", \"city\": \"Haripur\", \"tehsil\": null, \"district\": \"Haripur\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T078",
+   "text": "Malakwal District Mandi bahauddin",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Malakwal\", \"tehsil\": null, \"district\": \"Mandi Bahauddin\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T079",
+   "text": "Taluka Hala District Matiari",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Hala\", \"tehsil\": \"Hala\", \"district\": \"Matiari\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T080",
+   "text": "GREEN town Millat road Faisalabad",
+   "output": "{\"house\": null, \"street\": \"Millat Road\", \"area\": \"Green Town\", \"city\": \"Faisalabad\", \"tehsil\": null, \"district\": \"Faisalabad\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T081",
+   "text": "Gulshan e Iqbal, Karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Gulshan-e-Iqbal\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Karachi East\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T082",
+   "text": "Jalal pur jattan gujrat",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Jalalpur Jattan\", \"tehsil\": null, \"district\": \"Gujrat\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T083",
+   "text": "Rawalpindi Bank colony dhmyal",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Bank Colony\", \"city\": \"Dhamial\", \"tehsil\": null, \"district\": \"Rawalpindi\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T084",
+   "text": "District Faisalabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": null, \"tehsil\": null, \"district\": \"Faisalabad\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T085",
+   "text": "Gujrat jalalpur jattan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Jalalpur Jattan\", \"tehsil\": null, \"district\": \"Gujrat\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T086",
+   "text": "Alnoor twon Alipur",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Alpur\", \"tehsil\": null, \"district\": \"Nowshera\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T087",
+   "text": "Jalalpur jattan- distt Gujrat",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Jalalpur Jattan\", \"tehsil\": null, \"district\": \"Gujrat\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T088",
+   "text": "Bama bala Punjab, Pakistan.",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bama Bala\", \"tehsil\": null, \"district\": \"Bhakkar\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T089",
+   "text": "Johi",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Johi\", \"tehsil\": null, \"district\": \"Dera Ghazi Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T090",
+   "text": "Dir maidan merami",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dir\", \"tehsil\": null, \"district\": \"Upper Dir\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T091",
+   "text": "my town city hydrabad qasimabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Qasimabad\", \"city\": \"Hyderabad\", \"tehsil\": null, \"district\": \"Hyderabad\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T092",
+   "text": "Colony no.3 khanewal",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Colony 3\", \"city\": \"Khanewal\", \"tehsil\": null, \"district\": \"Khanewal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T093",
+   "text": "Distt.Rahim Yar Khan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": null, \"tehsil\": null, \"district\": \"Rahim Yar Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T094",
+   "text": "Liyaqatpur",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Liqaatpur\", \"tehsil\": null, \"district\": \"Rahim Yar Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T095",
+   "text": "Odigram swat",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Odigram\", \"tehsil\": null, \"district\": \"Swat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T096",
+   "text": "Kotmoman , distt. Sargodha",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kot Moman\", \"tehsil\": null, \"district\": \"Sargodha\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T097",
+   "text": "Chanab Naghar, Chinyoat",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chanab Nagar\", \"tehsil\": null, \"district\": \"Khyber\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T098",
+   "text": "Micro Tower, New Sukkur",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Micro Tower\", \"city\": \"New Sukkur\", \"tehsil\": null, \"district\": \"Sukkur\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": false
+   }
+  },
+  {
+   "id": "T099",
+   "text": "Javed colony 49 tail PAF road Sargodha",
+   "output": "{\"house\": null, \"street\": \"PAF Road\", \"area\": \"Javed Colony 49\", \"city\": \"Sargodha\", \"tehsil\": null, \"district\": \"Sargodha\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T100",
+   "text": "D-17, Islamabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Sector D-17\", \"city\": \"Islamabad\", \"tehsil\": null, \"district\": \"Islamabad\", \"province\": \"Islamabad Capital Territory\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T101",
+   "text": "Khipro, diatrict sanghar",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Khipro\", \"tehsil\": null, \"district\": \"Sanghar\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T102",
+   "text": "Frij Murar Deira Dubai",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Dera Farid Murar\", \"city\": \"Dubai\", \"tehsil\": null, \"district\": null, \"province\": null, \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T103",
+   "text": "Fazilpur district rajanpur",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Fazilpur\", \"tehsil\": null, \"district\": \"Rajanpur\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T104",
+   "text": "Village Gazi Jalbani Talka Nasirabad District Kamabr Shadadkot",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Gazi Jalbani\", \"tehsil\": \"Nasirabad\", \"district\": \"Kambar Shahdadkot\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T105",
+   "text": "Chak # 93 RB chitti kalan ,tehsil jaranwala ,district faisalabad.",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chak 93 RB\", \"tehsil\": \"Jaranwala\", \"district\": \"Faisalabad\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T106",
+   "text": "Ghakhar",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Ghakhar Mandi\", \"tehsil\": null, \"district\": \"Khanewal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T107",
+   "text": "G11/2 islamabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Sector G-11/2\", \"city\": \"Islamabad\", \"tehsil\": null, \"district\": \"Islamabad\", \"province\": \"Islamabad Capital Territory\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T108",
+   "text": "Teh.. Bhalwal. Distic.. Sargodha.",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bhalwal\", \"tehsil\": \"Bhalwal\", \"district\": \"Sargodha\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T109",
+   "text": "Qadar twon gt rood wah cantt",
+   "output": "{\"house\": null, \"street\": \"GT Road\", \"area\": \"Wah Cantt\", \"city\": \"Quadrano\", \"tehsil\": null, \"district\": \"Quadrano\", \"province\": \"Balochistan\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T110",
+   "text": "Tulamba",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Tulamba\", \"tehsil\": null, \"district\": \"Kotli\", \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T111",
+   "text": "Ghakkhar Mandi District Gujranwala",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Ghakkhar Mandi\", \"tehsil\": null, \"district\": \"Gujranwala\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T112",
+   "text": "Gondal Town near General Bus Stand Sargodha.",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Gondal Town\", \"city\": \"Sargodha\", \"tehsil\": null, \"district\": \"Sargodha\", \"province\": \"Punjab\", \"landmark\": \"Near General Bus Stand\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T113",
+   "text": "Khanqah Shrif Bahawalpur",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Khanqah Shif\", \"tehsil\": null, \"district\": \"Bahawalpur\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T114",
+   "text": "Dokota",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dokota\", \"tehsil\": null, \"district\": \"Sujawal\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T115",
+   "text": "Punjab, Lahore Pakistan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T116",
+   "text": "Rehmatabad Toba Tek singh",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Rehmatabad\", \"city\": \"Toba Tek Singh\", \"tehsil\": null, \"district\": \"Toba Tek Singh\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T117",
+   "text": "Lahoreb",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T118",
+   "text": "District Dir Upper Darora",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Darora\", \"tehsil\": null, \"district\": \"Upper Dir\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T119",
+   "text": "House 2-D, Shane Salam road, gulberg III, Lahore",
+   "output": "{\"house\": \"House 2-D\", \"street\": \"Shane Salam Road\", \"area\": \"Gulberg III\", \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T120",
+   "text": "Sadiqabad Distric Rahim Yar khan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Sadiqabad\", \"tehsil\": null, \"district\": \"Rahim Yar Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T121",
+   "text": "Jalal Park, Mehmood road, sheikhupura road, Shahdara, Lahore",
+   "output": "{\"house\": null, \"street\": \"Mehmood Road\", \"area\": \"Jalal Park\", \"city\": \"Shahdara\", \"tehsil\": null, \"district\": \"Lakki Marwat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T122",
+   "text": "Tehsil & Distt Chakwal",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chakwal\", \"tehsil\": \"Chakwal\", \"district\": \"Chakwal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T123",
+   "text": "Khairpur Nathan Shah ( KNS) District Dadu",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Khairpur Nathan Shah (KNS)\", \"tehsil\": null, \"district\": \"Dadu\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T124",
+   "text": "Haveli lak",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Haveli Lak\", \"tehsil\": null, \"district\": \"Mianwali\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T125",
+   "text": "Tulka",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Tulka\", \"tehsil\": null, \"district\": \"Bajaur\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T126",
+   "text": "Malakand egancy. Dargai bazar",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dargai Bazar\", \"tehsil\": null, \"district\": \"Malakand\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T127",
+   "text": "Village lal Khan Laghari P/O jaffar Khan Laghari tehsil sinjhoro distt Sanghar",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Lal Khan Laghari\", \"tehsil\": \"Sinjhoro\", \"district\": \"Sanghar\", \"province\": \"Sindh\", \"landmark\": \"Post Office Jaffar Khan Laghari\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T128",
+   "text": "Kot Addu district muzffargarh",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kot Addu\", \"tehsil\": null, \"district\": \"Muzaffargarh\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T129",
+   "text": "Thokar niaz bhaig Lahore",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Thokar Niaz Bhaig\", \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T130",
+   "text": "Rahim yar Khan city Sadiq abad",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Sadiqabad\", \"tehsil\": null, \"district\": \"Rahim Yar Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T131",
+   "text": "District Sargodha, Tehsil Bhera, P/O Bhera, village Dahr",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dahar\", \"tehsil\": \"Bhera\", \"district\": \"Sargodha\", \"province\": \"Punjab\", \"landmark\": \"Post Office Bhera\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T132",
+   "text": "Batkhela, Thana region",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Batkhela\", \"tehsil\": null, \"district\": \"Thana\", \"province\": \"Balochistan\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T133",
+   "text": "Engro Loading Gate Daharki dist Ghotki",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Daharki\", \"tehsil\": null, \"district\": \"Ghotki\", \"province\": \"Sindh\", \"landmark\": \"Post Office Engro Loading Gate\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": false
+   }
+  },
+  {
+   "id": "T135",
+   "text": "DGK A Block",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"DGK Phase A Block\", \"city\": \"Dera Ghazi Khan\", \"tehsil\": null, \"district\": \"Dera Ghazi Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T136",
+   "text": "Sadiqabad Diss Rahim yar khan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Sadiqabad\", \"tehsil\": null, \"district\": \"Rahim Yar Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T137",
+   "text": "Mandi shah jevna",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Mandi Shah Jivna\", \"tehsil\": null, \"district\": \"Jhelum\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T138",
+   "text": "Harrapa Station, Sahiwal",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Harrapa Station\", \"tehsil\": null, \"district\": \"Sahiwal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T139",
+   "text": "Azam town calss 8",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Azam Town Class 8\", \"city\": \"Calistan\", \"tehsil\": null, \"district\": \"Kohlu\", \"province\": \"Balochistan\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T140",
+   "text": "Bukhteyari Gardan Khanewal",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Garden Khanewal\", \"tehsil\": null, \"district\": \"Bhakkar\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T141",
+   "text": "Islamabad sohan",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Sohan\", \"city\": \"Islamabad\", \"tehsil\": null, \"district\": \"Islamabad\", \"province\": \"Islamabad Capital Territory\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T142",
+   "text": "Gulshan e ibal",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Gulshan-e-Iqbal\", \"city\": \"Islamabad\", \"tehsil\": null, \"district\": \"Islamabad\", \"province\": \"Islamabad Capital Territory\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T143",
+   "text": "Village Mangraj P/O Sukhchainpur Tehseel / Zila Mirpur Azad Kashmir",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Mangraj\", \"tehsil\": \"Sukhchainpur\", \"district\": \"Mirpur\", \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": false,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": false
+   }
+  },
+  {
+   "id": "T144",
+   "text": "Pir mahal /toba tek singh",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Pir Mahal\", \"tehsil\": null, \"district\": \"Toba Tek Singh\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T145",
+   "text": "DG Khan/ DG Khan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dera Ghazi Khan\", \"tehsil\": null, \"district\": \"Dera Ghazi Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T146",
+   "text": "Kangra Colony Haripur",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Kangra Colony\", \"city\": \"Haripur\", \"tehsil\": null, \"district\": \"Haripur\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T148",
+   "text": "Model City Lodhran",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Model City\", \"city\": \"Lodhran\", \"tehsil\": null, \"district\": \"Lodhran\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T149",
+   "text": "Town ship bannu",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bannu\", \"tehsil\": null, \"district\": \"Bannu\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T150",
+   "text": "Shadman Town. karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Shadman Town\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Karachi West\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T151",
+   "text": "district lakki marwat",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": null, \"tehsil\": null, \"district\": \"Lakki Marwat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T152",
+   "text": "Loralai District",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": null, \"tehsil\": null, \"district\": \"Loralai\", \"province\": \"Balochistan\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T153",
+   "text": "Khairpur mirs sindh",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Khairpur\", \"tehsil\": null, \"district\": \"Khairpur\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T154",
+   "text": "Tehsil Alpurai district Shangla",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Alpuri\", \"tehsil\": \"Alpuri\", \"district\": \"Shangla\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T155",
+   "text": "Kabirwala, Khanewal",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kabirwala\", \"tehsil\": null, \"district\": \"Khanewal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T156",
+   "text": "QILA DIDAR SINGH",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Qila Didar Singh\", \"tehsil\": null, \"district\": \"Gujranwala\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T157",
+   "text": "Agrics Town, Raiwand Road Lahore",
+   "output": "{\"house\": null, \"street\": \"Raiwind Road\", \"area\": \"Agricultural Town\", \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T158",
+   "text": "بصیرہ تحصیل و ضلع مظفرگڑھ",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bashirah\", \"tehsil\": \"Bashirah\", \"district\": \"Muzaffargarh\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": false,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T159",
+   "text": "mirpur",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Mirpur\", \"tehsil\": null, \"district\": \"Mirpur\", \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T160",
+   "text": "Bhan syedabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bhan Saeedabad\", \"tehsil\": null, \"district\": \"Jamshoro\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T161",
+   "text": "zila toba tak sing tahseel gojjra",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Gojra\", \"tehsil\": \"Gojra\", \"district\": \"Toba Tek Singh\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T162",
+   "text": "خدیجہ سٹریٹ سیالکوٹ",
+   "output": "{\"house\": null, \"street\": \"Xadhi Jaw Street\", \"area\": null, \"city\": \"Sialkot\", \"tehsil\": null, \"district\": \"Sialkot\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": false,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T163",
+   "text": "Chashma Road Kokar p/o Mandhran kalan teh and distt Dera Ismail Khan",
+   "output": "{\"house\": null, \"street\": \"Chashma Road\", \"area\": \"Kokar\", \"city\": \"Mandhran Kalan\", \"tehsil\": \"Mandhran Kalan\", \"district\": \"Dera Ismail Khan\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": \"Post Office Mandhran Kalan\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": false,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T164",
+   "text": "Jalal pur peer dist multan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Jalalpur Pir\", \"tehsil\": null, \"district\": \"Multan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T165",
+   "text": "Islamababd",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Islamabad\", \"tehsil\": null, \"district\": \"Islamabad\", \"province\": \"Islamabad Capital Territory\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T166",
+   "text": "AJK city kotli",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kotli\", \"tehsil\": null, \"district\": \"Kotli\", \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T167",
+   "text": "Dhamial",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dhamial\", \"tehsil\": null, \"district\": \"Upper Dir\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T168",
+   "text": "Dalbandin, Chagai",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dalbandin\", \"tehsil\": null, \"district\": \"Chagai\", \"province\": \"Balochistan\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T169",
+   "text": "Noushehra. Soon valley",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Noushehra\", \"tehsil\": null, \"district\": \"Abbottabad\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T170",
+   "text": "Usman wala District Kasur punjab pakistan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Usmanwala\", \"tehsil\": null, \"district\": \"Kasur\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T171",
+   "text": "Mustafa Town Wahdat Road Lahore",
+   "output": "{\"house\": null, \"street\": \"Wahdat Road\", \"area\": \"Mustafa Town\", \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T172",
+   "text": "Rawal Town, Islamabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Rawal Town\", \"city\": \"Islamabad\", \"tehsil\": null, \"district\": \"Islamabad\", \"province\": \"Islamabad Capital Territory\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T173",
+   "text": "Muzzaffarabad azad kashmir",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Muzzaffarabad\", \"tehsil\": null, \"district\": \"Muzaffarabad\", \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T174",
+   "text": "PO Bakhshipul Peshawar",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Peshawar\", \"tehsil\": null, \"district\": \"Peshawar\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": \"Post Office Bakhshipul\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T175",
+   "text": "Thatta @ makli",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Thatta\", \"tehsil\": null, \"district\": \"Thatta\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T176",
+   "text": "Balakot district Mansehra",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Balakot\", \"tehsil\": null, \"district\": \"Mansehra\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T177",
+   "text": "Bhurban Murree",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bhurban\", \"tehsil\": null, \"district\": \"Murree\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T178",
+   "text": "سکہر",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Sukkur\", \"tehsil\": null, \"district\": \"Sukkur\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T179",
+   "text": "Mingora Swat",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Mingora\", \"tehsil\": null, \"district\": \"Swat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T180",
+   "text": "Opposite Ridge House, Bath Island, Karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Bath Island\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Karachi Central\", \"province\": \"Sindh\", \"landmark\": \"Opposite Ridge House\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T181",
+   "text": "Munda lower Dir",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Munda\", \"tehsil\": null, \"district\": \"Lower Dir\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T182",
+   "text": "Gulistan e Johar, Karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Gulistan-e-Johar\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Karachi East\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T183",
+   "text": "Multi Gardens Islamabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Multi Gardens\", \"city\": \"Islamabad\", \"tehsil\": null, \"district\": \"Islamabad\", \"province\": \"Islamabad Capital Territory\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T184",
+   "text": "More khunda district Nankana sahib",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"More Khunda\", \"tehsil\": null, \"district\": \"Nankana Sahib\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T185",
+   "text": "MANDI BAHU DIN. MALAKWAL",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Malakwal\", \"tehsil\": null, \"district\": \"Mandi Bahauddin\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T186",
+   "text": "Kanju Road (Old Gwado Bazar) Mingora Swat",
+   "output": "{\"house\": null, \"street\": \"Kanju Road\", \"area\": \"Old Gwado Bazar\", \"city\": \"Mingora\", \"tehsil\": null, \"district\": \"Swat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T187",
+   "text": "Judicial complex hernoli, piplan",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Judicial Complex\", \"city\": \"Piplan\", \"tehsil\": null, \"district\": \"Mianwali\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": false
+   }
+  },
+  {
+   "id": "T188",
+   "text": "Hajveri town Lahore",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Hajveri Town\", \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T189",
+   "text": "Bhera(sargodha)",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bhera\", \"tehsil\": null, \"district\": \"Sargodha\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T190",
+   "text": "Wan bhachran mianwali",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Wan Bhachran\", \"tehsil\": null, \"district\": \"Mianwali\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T191",
+   "text": "University Town Peshwar",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"University Town\", \"city\": \"Peshawar\", \"tehsil\": null, \"district\": \"Peshawar\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T192",
+   "text": "district: Vehari and city: mailsi",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Mailsi\", \"tehsil\": null, \"district\": \"Vehari\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T193",
+   "text": "Rahim Year Khan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Rahim Yar Khan\", \"tehsil\": null, \"district\": \"Rahim Yar Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T194",
+   "text": "Jauharabad District Khushab",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Jauharabad\", \"tehsil\": null, \"district\": \"Khushab\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T195",
+   "text": "sahiwal ,harappa station, chak no 142/9.l",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chak 142/9\", \"tehsil\": null, \"district\": \"Sahiwal\", \"province\": \"Punjab\", \"landmark\": \"Harappa Station\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T196",
+   "text": "Gulzarehijri Karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Gulzar-e-Hijri\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Karachi Central\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T197",
+   "text": "Raza Garden sargodha",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Raza Garden\", \"city\": \"Sargodha\", \"tehsil\": null, \"district\": \"Sargodha\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T198",
+   "text": "City mian jo goth district shikarpur sindh",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Mian Jo Goth\", \"tehsil\": null, \"district\": \"Shikarpur\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T199",
+   "text": "Abbas Town, Jauharabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Abbas Town\", \"city\": \"Jauharabad\", \"tehsil\": null, \"district\": \"Khanewal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T200",
+   "text": "Chitral kpk",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chitral\", \"tehsil\": null, \"district\": \"Lower Chitral\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T201",
+   "text": "Mohala touheed Abad Mianwali road Talagang district Chakwal",
+   "output": "{\"house\": null, \"street\": \"Mianwali Road\", \"area\": \"Mohalla Toheed Abad\", \"city\": \"Talagang\", \"tehsil\": null, \"district\": \"Chakwal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T202",
+   "text": "Lahore johar town",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Johar Town\", \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T203",
+   "text": "Rawalpindi cantt",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Rawalpindi\", \"tehsil\": null, \"district\": \"Rawalpindi\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T204",
+   "text": "Tehsil and District Rajanpur",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Rajanpur\", \"tehsil\": \"Rajanpur\", \"district\": \"Rajanpur\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T205",
+   "text": "Karor Lal Esan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Karor Lal Esan\", \"tehsil\": null, \"district\": \"Layyah\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T206",
+   "text": "Gunjial, Tehsil Quaidabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Gunjial\", \"tehsil\": \"Quaidabad\", \"district\": \"Khushab\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T207",
+   "text": "Sohbat Pur",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Sohbatpur\", \"tehsil\": null, \"district\": \"Thatta\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T208",
+   "text": "baseerpure district okara",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Baseerpure\", \"tehsil\": null, \"district\": \"Okara\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T209",
+   "text": "Garden town sillanwali Sargodha",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Garden Town\", \"city\": \"Sargodha\", \"tehsil\": null, \"district\": \"Sargodha\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T210",
+   "text": "Daraban khurd TEH:prova DISTT: dera ismail khan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Daraban Khurd\", \"tehsil\": \"Provah\", \"district\": \"Dera Ismail Khan\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": false,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T211",
+   "text": "Tehsil kot addu district muzaffargarh",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kot Addu\", \"tehsil\": \"Kot Addu\", \"district\": \"Muzaffargarh\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T212",
+   "text": "sargodha silanwali road hameed town",
+   "output": "{\"house\": null, \"street\": \"Sila Nanwali Road\", \"area\": \"Hamid Town\", \"city\": \"Sargodha\", \"tehsil\": null, \"district\": \"Sargodha\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": false,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T213",
+   "text": "Chicago",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chicago\", \"tehsil\": null, \"district\": null, \"province\": null, \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T214",
+   "text": "North York",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"North York\", \"tehsil\": null, \"district\": null, \"province\": null, \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T215",
+   "text": "Gudwal. Wah cantt",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Gudwal\", \"tehsil\": null, \"district\": \"Rawalpindi\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T216",
+   "text": "Arbab Road, Peshawar",
+   "output": "{\"house\": null, \"street\": \"Arbab Road\", \"area\": null, \"city\": \"Peshawar\", \"tehsil\": null, \"district\": \"Peshawar\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T217",
+   "text": "Muzaffarabad central Bar Muzaffarabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Central Bar\", \"city\": \"Muzaffarabad\", \"tehsil\": null, \"district\": \"Muzaffarabad\", \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": false
+   }
+  },
+  {
+   "id": "T218",
+   "text": "Jamil Chowk, Ringroad",
+   "output": "{\"house\": null, \"street\": \"Ring Road\", \"area\": null, \"city\": \"Jamil Chowk\", \"tehsil\": null, \"district\": \"Swat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": false
+   }
+  },
+  {
+   "id": "T219",
+   "text": "Teh pind daden khan distt jhelum",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Pind Dadan Khan\", \"tehsil\": \"Pind Dadan Khan\", \"district\": \"Jhelum\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T220",
+   "text": "Saraij Gresha",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Sarai J Gresha\", \"tehsil\": null, \"district\": \"Gujrat\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T221",
+   "text": "sir syed town/ karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Sir Syed Town\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Karachi Central\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T222",
+   "text": "dera ismaiel khan kulachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kulachi\", \"tehsil\": null, \"district\": \"Dera Ismail Khan\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T223",
+   "text": "Bhakkar",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bhakkar\", \"tehsil\": null, \"district\": \"Bhakkar\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T224",
+   "text": "Shadab colony Lahore",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Shadab Colony\", \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T225",
+   "text": "tehsil Bhalwal District Sargodha",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bhalwal\", \"tehsil\": \"Bhalwal\", \"district\": \"Sargodha\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T226",
+   "text": "118 block D satellite town Sargodha",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Satellite Town Block D\", \"city\": \"Sargodha\", \"tehsil\": null, \"district\": \"Sargodha\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": false,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T227",
+   "text": "Haripur Hazara, KPK",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Haripur Hazara\", \"tehsil\": null, \"district\": \"Haripur\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T228",
+   "text": "saudabad, Malir, Karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Saudabad\", \"city\": \"Malir\", \"tehsil\": null, \"district\": \"Malir\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T229",
+   "text": "gulberg town Phalia road mandibhauddin",
+   "output": "{\"house\": null, \"street\": \"Phalia Road\", \"area\": \"Gulberg Town\", \"city\": \"Mandi Bahauddin\", \"tehsil\": null, \"district\": \"Mandi Bahauddin\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T230",
+   "text": "Tehsil Samundri District Faisalabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Samundri\", \"tehsil\": \"Samundri\", \"district\": \"Faisalabad\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T231",
+   "text": "DAJAL (Tehsil JamPur, District RajanPur)",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dajal\", \"tehsil\": \"Jampur\", \"district\": \"Rajanpur\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T232",
+   "text": "Renala Khurd, District Okara",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Renala Khurd\", \"tehsil\": null, \"district\": \"Okara\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T233",
+   "text": "Etobicoke M9C 5H5 Ontrio Canada",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Etobicoke M9C 5H5\", \"city\": \"Ontario\", \"tehsil\": null, \"district\": \"Toronto\", \"province\": \"Ontario\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T234",
+   "text": "Tehseel Tandlianwala distric faislabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Tandlianwala\", \"tehsil\": \"Tandlianwala\", \"district\": \"Faisalabad\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T235",
+   "text": "Bismillah town Kunri",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Bismillah Town\", \"city\": \"Kunri\", \"tehsil\": null, \"district\": \"Umerkot\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T236",
+   "text": "Chakrala Mianwali",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chakrala\", \"tehsil\": null, \"district\": \"Mianwali\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T237",
+   "text": "Bhogiwal Road, Baghbanpura Lahore",
+   "output": "{\"house\": null, \"street\": \"Bhogiwal Road\", \"area\": \"Baghbanpura\", \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T238",
+   "text": "Rahim yar khan. Feroza",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Feroza\", \"tehsil\": null, \"district\": \"Rahim Yar Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T239",
+   "text": "Kohat Khyber pakhtunkhwa",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kohat\", \"tehsil\": null, \"district\": \"Kohat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T240",
+   "text": "Shaheed Benazir Abad",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Shaheed Benazir Abad\", \"tehsil\": null, \"district\": \"Kasur\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T241",
+   "text": "Hassan town multan road lahore",
+   "output": "{\"house\": null, \"street\": \"Multan Road\", \"area\": \"Hassan Town\", \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T242",
+   "text": "Village jhalay post office dhudial tehsil and district chakwal",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Jhalaly\", \"tehsil\": \"Dhudial\", \"district\": \"Chakwal\", \"province\": \"Punjab\", \"landmark\": \"Post Office Dhudial\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": false,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T243",
+   "text": "Harnoli (42020)",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Harnoli\", \"tehsil\": null, \"district\": \"Mianwali\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T244",
+   "text": "Chak beli khan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chak Beli Khan\", \"tehsil\": null, \"district\": \"Rawalpindi\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T245",
+   "text": "Saeedabad 4B Baldia town karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Baldia Town 4-B\", \"city\": \"Saeedabad\", \"tehsil\": null, \"district\": \"Karak\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T246",
+   "text": "City Topi village maini",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Topi\", \"tehsil\": null, \"district\": \"Mansehra\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T247",
+   "text": "Dist Muzaffar Garh",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": null, \"tehsil\": null, \"district\": \"Muzaffargarh\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T248",
+   "text": "PD KHAN",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Pind Dadan Khan\", \"tehsil\": null, \"district\": \"Mianwali\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T249",
+   "text": "Mohammedi Colony",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Mohammedi Colony\", \"tehsil\": null, \"district\": \"Sukkur\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T250",
+   "text": "تحصیل کروڑ ضلع لیہ",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kudirat\", \"tehsil\": \"Kudirat\", \"district\": \"Layyah\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": false,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T251",
+   "text": "Kashrote Gilgit near park hotel..",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kashmore\", \"tehsil\": null, \"district\": \"Kashmore\", \"province\": \"Sindh\", \"landmark\": \"Near Park Hotel\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T252",
+   "text": "Fazilpur Distt Rajanpur",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Fazilpur\", \"tehsil\": null, \"district\": \"Rajanpur\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T253",
+   "text": "Khwaza Khela Swat",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Khwaza Khela\", \"tehsil\": null, \"district\": \"Swat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T254",
+   "text": "Razatown",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Raza Town\", \"tehsil\": null, \"district\": \"Lodhran\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T255",
+   "text": "Kotla jam Distt Bhakkar",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kotla Jam\", \"tehsil\": null, \"district\": \"Bhakkar\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T256",
+   "text": "Dulle Wala tehsil darya Khan district bhakkar",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dulle Wala\", \"tehsil\": \"Darya Khan\", \"district\": \"Bhakkar\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T257",
+   "text": "PO Lilla(Bharwana) Town, Tehsil Pind Dadan Khan, District Jhelum",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Lilla\", \"tehsil\": \"Pind Dadan Khan\", \"district\": \"Jhelum\", \"province\": \"Punjab\", \"landmark\": \"Post Office Lilla\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T258",
+   "text": "Bin Qasim Town",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bin Qasim Town\", \"tehsil\": null, \"district\": \"Quetta\", \"province\": \"Balochistan\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T259",
+   "text": "kpk bannu",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bannu\", \"tehsil\": null, \"district\": \"Bannu\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T260",
+   "text": "korangi no 4, karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Korangi Sector 4\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Korangi\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T261",
+   "text": "Mangrotha east thesil taunsa District dg khan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Mangrotha\", \"tehsil\": \"Taunsa\", \"district\": \"Dera Ghazi Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T262",
+   "text": "Kotli",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kotli\", \"tehsil\": null, \"district\": \"Kotli\", \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T263",
+   "text": "Kotli Azad Jammu & Kashmir",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kotli\", \"tehsil\": null, \"district\": \"Kotli\", \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T264",
+   "text": "Usman wala kasur",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Usmanwala\", \"tehsil\": null, \"district\": \"Kasur\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T265",
+   "text": "Renala Khurd",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Renala Khurd\", \"tehsil\": null, \"district\": \"Okara\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T266",
+   "text": "Tarnol Islamabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Tarnol\", \"tehsil\": null, \"district\": \"Islamabad\", \"province\": \"Islamabad Capital Territory\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T267",
+   "text": "Chian Wali Village Tehsil Kamoke",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Chianwali\", \"tehsil\": \"Kamoke\", \"district\": \"Kohat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T268",
+   "text": "Dera ismail khan (kpk)",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dera Ismail Khan\", \"tehsil\": null, \"district\": \"Dera Ismail Khan\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T269",
+   "text": "Distt Muzafar Garh",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": null, \"tehsil\": null, \"district\": \"Muzaffargarh\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T270",
+   "text": "Peshawar Kpk",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Peshawar\", \"tehsil\": null, \"district\": \"Peshawar\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T271",
+   "text": "Shah faiz colony Burewala",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Shah Faiz Colony\", \"city\": \"Burewala\", \"tehsil\": null, \"district\": \"Vehari\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T272",
+   "text": "تونسہ شریف ضلع ڈیرہ غازیخان",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Tunseh Sharif\", \"tehsil\": null, \"district\": \"Dera Ghazi Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T273",
+   "text": "Peer chatter sharif Village... Fateh pur ....city layyah ...district",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Peer Chatter Sharif\", \"tehsil\": null, \"district\": \"Layyah\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T274",
+   "text": "Islamabad, Pakistan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Islamabad\", \"tehsil\": null, \"district\": \"Islamabad\", \"province\": \"Islamabad Capital Territory\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T275",
+   "text": "Bosal Sukha",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bosal Sukha\", \"tehsil\": null, \"district\": \"Mandi Bahauddin\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T276",
+   "text": "city mithra bangla tehsil yazman mandi",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Mithra Bangla\", \"tehsil\": \"Yazman Mandi\", \"district\": \"Rawalpindi\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T277",
+   "text": "House no 1 street no 4 gulshan colony ward no 14 jampur",
+   "output": "{\"house\": \"House 1\", \"street\": \"Street 4\", \"area\": \"Gulshan Colony Ward 14\", \"city\": \"Jampur\", \"tehsil\": null, \"district\": \"Jampur\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T278",
+   "text": "Tehstl, Distt Toba Tek Singh",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Tehstl\", \"tehsil\": \"Tehstl\", \"district\": \"Toba Tek Singh\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": false,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T279",
+   "text": "Midel town lahore",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Midh Town\", \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T280",
+   "text": "Charbagh",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Charbagh\", \"tehsil\": null, \"district\": \"Swat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T281",
+   "text": "Minhala Khurd Dakhana Khass Lahore Cantt.",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Minhala Khurd\", \"city\": \"Lahore\", \"tehsil\": null, \"district\": \"Lahore\", \"province\": \"Punjab\", \"landmark\": \"Post Office Khass\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": false
+   }
+  },
+  {
+   "id": "T282",
+   "text": "خانیوال ابراہیم ٹاؤن",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Ibrahim Town\", \"city\": \"Khanewal\", \"tehsil\": null, \"district\": \"Khanewal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T283",
+   "text": "Pir mehal",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Pir Mahal\", \"tehsil\": null, \"district\": \"Mianwali\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T284",
+   "text": "Dera Ismail khan ,zafarabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Zafarabad\", \"tehsil\": null, \"district\": \"Dera Ismail Khan\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T285",
+   "text": "Patoki",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Patoki\", \"tehsil\": null, \"district\": \"Sanghar\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T286",
+   "text": "Gojra",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Gojra\", \"tehsil\": null, \"district\": \"Lakki Marwat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T287",
+   "text": "Tehsil Darya khan, Dist. Bhakkat",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Darya Khan\", \"tehsil\": \"Darya Khan\", \"district\": \"Bhakkar\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T288",
+   "text": "بھکر",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bhakkar\", \"tehsil\": null, \"district\": \"Bhakkar\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T289",
+   "text": "Dist Faisalbad Tehseel Jaranwala",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Jaranwala\", \"tehsil\": \"Jaranwala\", \"district\": \"Faisalabad\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T290",
+   "text": "Wah Cantt, Tehsil Taxila, District Rawalpindi",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Taxila\", \"tehsil\": \"Taxila\", \"district\": \"Rawalpindi\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T291",
+   "text": "Bhowana distt chiniot",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bhawana\", \"tehsil\": null, \"district\": \"Chiniot\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T292",
+   "text": "Faisalabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Faisalabad\", \"tehsil\": null, \"district\": \"Faisalabad\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T293",
+   "text": "Ghulam Muhammad Abad Faisalabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Ghulam Muhammad Abad\", \"city\": \"Faisalabad\", \"tehsil\": null, \"district\": \"Faisalabad\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T294",
+   "text": "Vill&p o thandkoi",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Pothandkoi\", \"tehsil\": null, \"district\": \"Dera Ismail Khan\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T295",
+   "text": "Kasoor",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kasoor\", \"tehsil\": null, \"district\": \"Mansehra\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T296",
+   "text": "Mohallah Sultaniya Tehsil Pahar Pur District Dera ismail Khan kpk",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Mohallah Sultaniya\", \"tehsil\": \"Paharpur\", \"district\": \"Dera Ismail Khan\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T297",
+   "text": "Pindi Gheb District Attock",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Pindi Gheb\", \"tehsil\": null, \"district\": \"Attock\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T298",
+   "text": "Shorkot city Dist Jhang",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Shorkot\", \"tehsil\": null, \"district\": \"Jhang\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T299",
+   "text": "Town Bhagtanwala",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Bhagtanwala\", \"tehsil\": null, \"district\": \"Sahiwal\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T300",
+   "text": "College colony upper dir",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"College Colony\", \"city\": \"Upper Dir\", \"tehsil\": null, \"district\": \"Upper Dir\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T301",
+   "text": "Dawoo road faisalabad",
+   "output": "{\"house\": null, \"street\": \"Dawoo Road\", \"area\": null, \"city\": \"Faisalabad\", \"tehsil\": null, \"district\": \"Faisalabad\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T302",
+   "text": "Dheedowali Tehsil Daska District Sialkot",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Dhadowali\", \"tehsil\": \"Daska\", \"district\": \"Sialkot\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T303",
+   "text": "Gulam bhttti kaloni",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Gulab Bhttti\", \"tehsil\": null, \"district\": \"Kalat\", \"province\": \"Balochistan\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T304",
+   "text": "Khanpur, district - Rahim yar khan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Khanpur\", \"tehsil\": null, \"district\": \"Rahim Yar Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T305",
+   "text": "Tehsil & District Sialkot",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Sialkot\", \"tehsil\": \"Sialkot\", \"district\": \"Sialkot\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T306",
+   "text": "Dear Ghazi Khan",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Ghazi Khan\", \"tehsil\": null, \"district\": \"Layyah\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T307",
+   "text": "Shajamal",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Shajamal\", \"tehsil\": null, \"district\": \"Rahim Yar Khan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T308",
+   "text": "Statistical Information Unit, Higher Education Commission, Sector H-8, Islamabad",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Sector H-8\", \"city\": \"Islamabad\", \"tehsil\": null, \"district\": \"Islamabad\", \"province\": \"Islamabad Capital Territory\", \"landmark\": \"Statistical Information Unit, Higher Education Commission\"}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T309",
+   "text": "Gadap Town Ayub Goth karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Gadap Town\", \"city\": \"Ayub Goth\", \"tehsil\": null, \"district\": \"Karachi West\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T310",
+   "text": "Karachi malir",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Malir\", \"city\": \"Karachi\", \"tehsil\": null, \"district\": \"Malir\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T311",
+   "text": "Quaidabad (Khushab)",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Quaidabad\", \"tehsil\": null, \"district\": \"Khushab\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T312",
+   "text": "Miana mohammad town Mirpur azad kashmir",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Mohammad Town\", \"city\": \"Mirpur\", \"tehsil\": null, \"district\": \"Mirpur\", \"province\": \"Azad Kashmir\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T313",
+   "text": "Khurrianwala Faisal abad",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Faisalabad\", \"city\": \"Khurrianwala\", \"tehsil\": null, \"district\": \"Faisalabad\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": false,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T314",
+   "text": "Surjani Town North Karachi",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Surjani Town\", \"city\": \"North Karachi\", \"tehsil\": null, \"district\": \"North Karachi\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": false,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T315",
+   "text": "Village Damas ,",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Damas\", \"tehsil\": null, \"district\": \"Swat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": false,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T316",
+   "text": "Therhi ( Habibabad)",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Therhi\", \"tehsil\": null, \"district\": \"Habibabad\", \"province\": \"Sindh\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T317",
+   "text": "satellite town khushab",
+   "output": "{\"house\": null, \"street\": null, \"area\": \"Satellite Town\", \"city\": \"Khushab\", \"tehsil\": null, \"district\": \"Khushab\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T318",
+   "text": "Kamra cantt",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Kamra\", \"tehsil\": null, \"district\": \"Pakpattan\", \"province\": \"Punjab\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": false,
+    "all_exact": false,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": false,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  },
+  {
+   "id": "T319",
+   "text": "Darra Adam Khel",
+   "output": "{\"house\": null, \"street\": null, \"area\": null, \"city\": \"Darra Adam Khel\", \"tehsil\": null, \"district\": \"Kohat\", \"province\": \"Khyber Pakhtunkhwa\", \"landmark\": null}",
+   "ok": {
+    "valid_json": true,
+    "admin_exact": true,
+    "all_exact": true,
+    "ok_house": true,
+    "ok_street": true,
+    "ok_area": true,
+    "ok_city": true,
+    "ok_tehsil": true,
+    "ok_district": true,
+    "ok_province": true,
+    "ok_landmark": true
+   }
+  }
+ ]
+}

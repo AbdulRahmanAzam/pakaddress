@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PakAddress</title>
+<style>
+  :root { --bg:#f6f7f4; --card:#fff; --ink:#1d2320; --muted:#5d6762; --line:#d9ded9; --accent:#0b6e4f; --warn:#a15c00; --bad:#b42318; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121614; --card:#1b201d; --ink:#e7ece9; --muted:#9aa6a0; --line:#2c3430; --accent:#3fbf8f; --warn:#e3a33b; --bad:#ff7a6e; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:1100px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { margin:0 0 4px; font-size:24px; }
+  p.sub { margin:0 0 18px; color:var(--muted); }
+  textarea { width:100%; min-height:150px; padding:12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); font:14px/1.5 ui-monospace, Consolas, monospace; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:10px 0 18px; }
+  button, label.btn { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:9px 16px; font-weight:600; cursor:pointer; }
+  button.secondary, label.btn { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  #status { color:var(--muted); }
+  .tablewrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--card); }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; white-space:nowrap; }
+  th { position:sticky; top:0; background:var(--card); font-weight:600; }
+  td.input { white-space:normal; min-width:220px; color:var(--muted); }
+  td.null { color:var(--line); }
+  .ok { color:var(--accent); font-weight:600; } .warn { color:var(--warn); font-weight:600; } .bad { color:var(--bad); font-weight:600; }
+  .pill { display:inline-block; padding:1px 8px; border-radius:99px; border:1px solid currentColor; font-size:12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PakAddress</h1>
+  <p class="sub">Paste customer addresses (one per line, English / Roman Urdu / Urdu) or load a CSV. Parsed on this computer by a 1.1 GB fine-tuned Qwen3-1.7B. Nothing is uploaded.</p>
+  <textarea id="inp">zila toba tak sing tahseel gojjra
+House no C-149 phase 1 p i a society karachi near johar thana
+Teh.. Bhalwal. Distic.. Sargodha.
+Village shukhdara tehsil matta district swat
+تحصیل کروڑ ضلع لیہ
+DGK A Block
+Islamabd</textarea>
+  <div class="row">
+    <button id="go">Parse addresses</button>
+    <label class="btn">Load CSV<input id="file" type="file" accept=".csv,.txt" hidden></label>
+    <button id="dl" class="secondary" disabled>Download cleaned CSV</button>
+    <span id="status"></span>
+  </div>
+  <div class="tablewrap"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+</main>
+<script>
+const FIELDS = ["house","street","area","city","tehsil","district","province","landmark"];
+let last = [];
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function render(rows) {
+  $("tbl").tHead.innerHTML = "<tr><th>#</th><th>Input</th>" + FIELDS.map(f => `<th>${f}</th>`).join("") + "<th>Ready to ship?</th><th>ms</th></tr>";
+  $("tbl").tBodies[0].innerHTML = rows.map((r, i) => {
+    const cells = FIELDS.map(f => r.fields && r.fields[f] ? `<td>${esc(r.fields[f])}</td>` : `<td class="null">null</td>`).join("");
+    const st = !r.fields ? `<span class="bad">error</span>` : r.issues.length ? `<span class="warn pill">${esc(r.issues.join("; "))}</span>` : `<span class="ok pill">ready</span>`;
+    return `<tr><td>${i + 1}</td><td class="input">${esc(r.input)}</td>${cells}<td>${st}</td><td>${r.ms}</td></tr>`;
+  }).join("");
+}
+async function run(lines) {
+  $("go").disabled = true; $("status").textContent = `Parsing ${lines.length} address(es) locally...`;
+  const t0 = performance.now();
+  try {
+    const res = await fetch("/api/parse", { method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({ lines }) });
+    const data = await res.json();
+    if (data.error) throw new Error(data.error);
+    last = data.results; render(last);
+    const ready = last.filter(r => r.fields && !r.issues.length).length;
+    $("status").textContent = `${last.length} parsed in ${((performance.now() - t0) / 1000).toFixed(1)} s. ${ready} ready, ${last.length - ready} need a WhatsApp follow-up.`;
+    $("dl").disabled = false;
+  } catch (e) { $("status").textContent = "Error: " + e.message + " (is llama-server running?)"; }
+  $("go").disabled = false;
+}
+$("go").onclick = () => run($("inp").value.split("\n").map(s => s.trim()).filter(Boolean));
+$("file").onchange = async (e) => {
+  const text = await e.target.files[0].text();
+  const lines = text.split(/\r?\n/).map(l => l.replace(/^"|"$/g, "").trim()).filter(Boolean);
+  $("inp").value = lines.join("\n"); run(lines);
+};
+$("dl").onclick = () => {
+  const q = (s) => `"${String(s ?? "").replace(/"/g, '""')}"`;
+  const csv = ["input," + FIELDS.join(",") + ",issues"].concat(last.map(r => [q(r.input), ...FIELDS.map(f => q(r.fields?.[f])), q(r.issues.join("; "))].join(","))).join("\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["﻿" + csv], {type: "text/csv"})); a.download = "addresses_cleaned.csv"; a.click();
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+data/raw/
+models/
+.venv/
+tools/
+kaggle/out_*/
+kaggle/kernel*/
+kaggle/dataset/
+__pycache__/
+*.log
+*.gguf

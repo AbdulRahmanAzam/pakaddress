@@ -1,0 +1,443 @@
+# id	house	street	area	city	tehsil	district	province	landmark
+# '-' = null. 'A|B' = either accepted; an empty alternative ('|A') means null is also accepted.
+# Province codes: PB SD KP BL ICT GB AJK. DROP = excluded (contains a personal name or is not an address).
+T000	-	-	-	Inayat Killi	-	Bajaur	KP	-
+T001	-	Multan Road	Mohlanwal	Lahore	-	Lahore	PB	-
+T002	-	-	-	Jahanian	-	Khanewal	PB	-
+T003	-	-	-	Karachi	-	-	SD	-
+T004	-	-	-	Dera Murad Jamali	-	Nasirabad	BL	-
+T005	-	-	-	Lahore	-	Lahore	PB	-
+T006	-	-	|Seem Afzalpur	Mirpur|Seem Afzalpur	-	Mirpur	AJK	-
+T007	-	-	-	Daska	-	Sialkot	PB	-
+T008	-	-	-	Alpuri	-	Shangla	KP	-
+T009	-	-	-	Shukhdara	Matta	Swat	KP	-
+T010	-	-	-	Chagmalai	Sarwakai	South Waziristan|Upper South Waziristan	KP	-
+T011	-	-	Sector G-1	Mirpur	-	Mirpur	AJK	-
+T012	-	-	-	Chak 180P	Sadiqabad	Rahim Yar Khan	PB	-
+T013	-	-	-	Kotbucks	-	-	-	-
+T014	-	-	-	Warburton	-	Nankana Sahib	PB	-
+T015	-	-	Multi Gardens Block C	Islamabad	-	Islamabad	ICT	-
+T016	-	-	-	Piplan	Piplan	Mianwali	PB	-
+T017	-	-	-	Pattoki	-	Kasur	PB	-
+T018	-	-	-	Islamabad	-	Islamabad	ICT	-
+T019	-	-	-	Jahanian	-	Khanewal	PB	-
+T020	-	-	-	Daharki|Ghotki	-	Ghotki	SD	-
+T021	-	-	Gulbahar 1	Peshawar	-	Peshawar	KP	-
+T022	-	Madni Street|Arbab Road|Arbab Road Madni Street	|Arbab Road	-	-	-	-	-
+T023	-	-	-	Kasur	-	Kasur	PB	-
+T024	-	-	North Nazimabad	Karachi	-	Karachi Central	SD	-
+T025	-	-	-	Khanpur	-	Rahim Yar Khan	PB	-
+T026	-	-	|Sadar	Jhang|Jhang Sadar	-	Jhang	PB	-
+T027	-	-	Shah Rukn-e-Alam Colony|Shah Rukn e Alam Colony	Multan	-	Multan	PB	-
+T028	-	-	New Karachi Town|New Karachi	Karachi	-	Karachi Central	SD	-
+T029	-	-	-	Alpuri	-	Shangla	KP	-
+T030	-	-	Gulshan-e-Iqbal Block 10|Gulshan Iqbal Block 10	Karachi	-	Karachi East	SD	-
+T031	-	-	-	Chakdara	|Adenzai	Lower Dir	KP	-
+T032	-	-	-	Khanbela|Khan Bela	-	Rahim Yar Khan	PB	-
+T033	-	-	-	Sukkur	-	Sukkur	SD	-
+T034	|PM House	-	-	Muzaffarabad	-	Muzaffarabad	AJK	PM House|
+T035	-	-	-	Toba Tek Singh	-	Toba Tek Singh	PB	-
+T036	-	-	North Nazimabad Town|North Nazimabad	Karachi	-	Karachi Central	SD	-
+T037	-	-	-	Dholka Akriawal	Jhang	Jhang	PB	-
+T038	-	-	-	Kasur	-	Kasur	PB	-
+T039	-	-	|Serla	Bhimber|Serla	-	Bhimber	AJK	-
+T040	-	-	-	Kamoke	-	Gujranwala	PB	-
+T041	-	-	-	|Dir	-	Lower Dir	KP	-
+T042	-	-	-	Kot Radha Kishan	-	Kasur	PB	-
+T043	-	-	-	-	-	-	KP	-
+T044	-	-	Gulraiz Housing Society	Rawalpindi	-	Rawalpindi	PB	-
+T045	-	-	Qasimabad	Hyderabad	-	Hyderabad	SD	-
+T046	-	-	-	Shinkiari	-	Mansehra	KP	-
+T047	-	-	Adda Zakheera|	Dunyapur	-	Lodhran	PB	|Adda Zakheera
+T048	-	-	-	Mansehra	-	Mansehra	KP	-
+T049	-	-	-	Usta Muhammad	-	Jaffarabad|Usta Muhammad	BL	-
+T050	-	-	Satellite Town	Quetta	-	Quetta	BL	-
+T051	-	-	-	Ali Pur Chatha	-	Gujranwala|Wazirabad	PB	-
+T052	-	-	-	Shorkot Cantt|Shorkot	-	Jhang	PB	-
+T053	-	-	PIB Colony	Karachi	-	Karachi East	SD	-
+T054	-	-	-	Samundri	-	Faisalabad	PB	-
+T055	-	-	-	Jhang	-	Jhang	PB	-
+T056	-	Tariq Road	-	Karachi	-	|Karachi East	SD	-
+T057	-	-	|Qasba Gujrat	Qasba Gujrat|Gujrat	-	|Gujrat|Muzaffargarh	PB	-
+T058	-	-	-	Jahanian	-	Khanewal	PB	-
+T059	-	Adyala Road	Ali Town	Rawalpindi	-	Rawalpindi	PB	-
+T060	-	-	-	Hujra Shah Muqeem	-	Okara	PB	|Post Office Hujra Shah Muqeem
+T061	-	-	-	Kabirwala	Kabirwala	Khanewal	PB	-
+T062	-	-	-	Sakhi Sarwar	-	Dera Ghazi Khan	PB	-
+T063	-	-	Paracha Colony Shahdara Town|Paracha Colony Shahdara	Lahore	-	Lahore	PB	-
+T064	House C-149|House C-149 First Floor	-	PIA Society Phase 1	Karachi	-	|Karachi East	SD	Near Johar Thanq|Near Johar Thana
+T065	-	-	|Nangal Sahdan	Muridke|Nangal Sahdan	-	Sheikhupura	PB	-
+T066	-	-	-	Nushki	-	Nushki	BL	-
+T067	-	-	-	Tando Allahyar	-	Tando Allahyar	SD	-
+T068	-	-	|Mayar	Mardan|Mayar	-	Mardan	KP	-
+T069	-	-	-	Dera Ghazi Khan	-	Dera Ghazi Khan	PB	-
+T070	DROP
+T071	-	-	Orangi Town Sector 10 Afridi Colony	Karachi	-	Karachi West	SD	-
+T072	-	-	-	Hazro	-	Attock	PB	-
+T073	-	-	-	Chunian	-	Kasur	PB	-
+T074	-	-	Mohallah Sultaniya	Paharpur	Paharpur	Dera Ismail Khan	KP	-
+T075	-	-	-	Fort Abbas	Fort Abbas	Bahawalnagar	PB	-
+T076	-	|Bhiria Road	-	Bhiria Road|Naushahro Feroze	-	Naushahro Feroze	SD	-
+T077	-	-	Hattar Industrial Estate	|Hattar	-	Haripur	KP	-
+T078	-	-	-	Malakwal	-	Mandi Bahauddin	PB	-
+T079	-	-	-	Hala	Hala	Matiari	SD	-
+T080	-	Millat Road	Green Town	Faisalabad	-	Faisalabad	PB	-
+T081	-	-	Gulshan-e-Iqbal	Karachi	-	Karachi East	SD	-
+T082	-	-	-	Jalalpur Jattan	-	Gujrat	PB	-
+T083	-	-	Bank Colony Dhamial|Bank Colony Dhmyal	Rawalpindi	-	Rawalpindi	PB	-
+T084	-	-	-	|Faisalabad	-	Faisalabad	PB	-
+T085	-	-	-	Jalalpur Jattan	-	Gujrat	PB	-
+T086	-	-	Al Noor Town|Alnoor Town	Alipur	-	Muzaffargarh|	PB	-
+T087	-	-	-	Jalalpur Jattan	-	Gujrat	PB	-
+T088	-	-	-	Bama Bala	-	-	PB	-
+T089	-	-	-	Johi	-	Dadu	SD	-
+T090	-	-	|Merami	Merami|Maidan	|Maidan	Lower Dir	KP	-
+T091	-	-	Qasimabad|My Town Qasimabad	Hyderabad	-	Hyderabad	SD	-
+T092	-	-	Colony 3	Khanewal	-	Khanewal	PB	-
+T093	-	-	-	|Rahim Yar Khan	-	Rahim Yar Khan	PB	-
+T094	-	-	-	Liaquatpur	-	Rahim Yar Khan	PB	-
+T095	-	-	-	Odigram	-	Swat	KP	-
+T096	-	-	-	Kot Momin	-	Sargodha	PB	-
+T097	-	-	-	Chenab Nagar	-	Chiniot	PB	-
+T098	-	-	New Sukkur	Sukkur	-	Sukkur	SD	Micro Tower
+T099	-	PAF Road	Javed Colony 49 Tail	Sargodha	-	Sargodha	PB	-
+T100	-	-	Sector D-17|D-17	Islamabad	-	Islamabad	ICT	-
+T101	-	-	-	Khipro	-	Sanghar	SD	-
+T102	-	-	Frij Murar Deira|Frij Murar	Dubai	-	-	-	-
+T103	-	-	-	Fazilpur	-	Rajanpur	PB	-
+T104	-	-	-	Gazi Jalbani|Ghazi Jalbani	Nasirabad	Qambar Shahdadkot	SD	-
+T105	-	-	|Chitti Kalan	Chak 93 RB|Chak 93 RB Chitti Kalan	Jaranwala	Faisalabad	PB	-
+T106	-	-	-	Ghakhar|Ghakhar Mandi	-	Gujranwala|Wazirabad	PB	-
+T107	-	-	Sector G-11/2|G-11/2	Islamabad	-	Islamabad	ICT	-
+T108	-	-	-	Bhalwal	Bhalwal	Sargodha	PB	-
+T109	-	GT Road	Qadar Town	Wah Cantt	-	Rawalpindi	PB	-
+T110	-	-	-	Tulamba	-	Khanewal	PB	-
+T111	-	-	-	Ghakhar Mandi|Ghakhar	-	Gujranwala|Wazirabad	PB	-
+T112	-	-	Gondal Town	Sargodha	-	Sargodha	PB	Near General Bus Stand
+T113	-	-	|Khanqah Sharif|Khanqah Shrif	Khanqah Sharif|Khanqah Shrif|Bahawalpur	-	Bahawalpur	PB	-
+T114	-	-	-	Dokota	-	|Lodhran	|PB	-
+T115	-	-	-	Lahore	-	Lahore	PB	-
+T116	-	-	|Rehmatabad	Toba Tek Singh|Rehmatabad	-	Toba Tek Singh	PB	-
+T117	-	-	-	Lahore	-	Lahore	PB	-
+T118	-	-	-	Darora	-	Upper Dir	KP	-
+T119	House 2-D	Shan-e-Salam Road|Shane Salam Road	Gulberg III|Gulberg 3	Lahore	-	Lahore	PB	-
+T120	-	-	-	Sadiqabad	-	Rahim Yar Khan	PB	-
+T121	-	Mehmood Road|Mehmood Road Sheikhupura Road|Sheikhupura Road	Jalal Park Shahdara|Jalal Park	Lahore	-	Lahore	PB	-
+T122	-	-	-	Chakwal	Chakwal	Chakwal	PB	-
+T123	-	-	-	Khairpur Nathan Shah	-	Dadu	SD	-
+T124	-	-	-	Haveli Lakha|Haveli Lak	-	|Okara	|PB	-
+T125	-	-	-	Tulka	-	-	-	-
+T126	-	-	|Dargai Bazar|Bazar	Dargai	-	Malakand	KP	-
+T127	-	-	-	Lal Khan Laghari	Sinjhoro	Sanghar	SD	Post Office Jaffar Khan Laghari
+T128	-	-	-	Kot Addu	-	Muzaffargarh|Kot Addu	PB	-
+T129	-	-	Thokar Niaz Baig|Thokar Niaz Bhaig	Lahore	-	Lahore	PB	-
+T130	-	-	-	Sadiqabad	-	Rahim Yar Khan	PB	-
+T131	-	-	-	Dahr	Bhera	Sargodha	PB	Post Office Bhera
+T132	-	-	|Thana|Thana Region	Batkhela	-	Malakand	KP	-
+T133	-	-	-	Daharki	-	Ghotki	SD	Engro Loading Gate
+T134	DROP
+T135	-	-	Block A	Dera Ghazi Khan	-	Dera Ghazi Khan	PB	-
+T136	-	-	-	Sadiqabad	-	Rahim Yar Khan	PB	-
+T137	-	-	-	Mandi Shah Jiwana|Shah Jiwana|Mandi Shah Jevna	-	|Jhang	|PB	-
+T138	-	-	-	Harappa|Harappa Station	-	Sahiwal	PB	-
+T139	-	-	Azam Town	-	-	-	-	-
+T140	-	-	Bukhtiyari Garden|Bukhteyari Garden|Bukhteyari Gardan	Khanewal	-	Khanewal	PB	-
+T141	-	-	Sohan	Islamabad	-	Islamabad	ICT	-
+T142	-	-	Gulshan-e-Iqbal|Gulshan e Ibal	|Karachi	-	|Karachi East	|SD	-
+T143	-	-	-	Mangraj	Mirpur	Mirpur	AJK	Post Office Sukhchainpur
+T144	-	-	-	Pir Mahal	-	Toba Tek Singh	PB	-
+T145	-	-	-	Dera Ghazi Khan	-	Dera Ghazi Khan	PB	-
+T146	-	-	Kangra Colony	Haripur	-	Haripur	KP	-
+T147	DROP
+T148	-	-	Model City	Lodhran	-	Lodhran	PB	-
+T149	-	-	Township|Town Ship	Bannu	-	Bannu	KP	-
+T150	-	-	Shadman Town	Karachi	-	|Karachi Central	SD	-
+T151	-	-	-	|Lakki Marwat	-	Lakki Marwat	KP	-
+T152	-	-	-	|Loralai	-	Loralai	BL	-
+T153	-	-	-	Khairpur	-	Khairpur	SD	-
+T154	-	-	-	Alpuri	Alpuri	Shangla	KP	-
+T155	-	-	-	Kabirwala	-	Khanewal	PB	-
+T156	-	-	-	Qila Didar Singh	-	Gujranwala	PB	-
+T157	-	Raiwind Road|Raiwand Road	Agrics Town	Lahore	-	Lahore	PB	-
+T158	-	-	-	Basira|Baseera	Muzaffargarh	Muzaffargarh	PB	-
+T159	-	-	-	Mirpur	-	Mirpur|	AJK|	-
+T160	-	-	-	Bhan Saeedabad|Bhan Syedabad	-	|Jamshoro	|SD	-
+T161	-	-	-	Gojra	Gojra	Toba Tek Singh	PB	-
+T162	-	Khadija Street	-	Sialkot	-	Sialkot	PB	-
+T163	-	Chashma Road	-	Kokar	Dera Ismail Khan	Dera Ismail Khan	KP	Post Office Mandhran Kalan
+T164	-	-	-	Jalalpur Pirwala|Jalalpur Peer	-	Multan	PB	-
+T165	-	-	-	Islamabad	-	Islamabad	ICT	-
+T166	-	-	-	Kotli	-	Kotli	AJK	-
+T167	-	-	Dhamial|	|Rawalpindi|Dhamial	-	|Rawalpindi	|PB	-
+T168	-	-	-	Dalbandin	-	Chagai	BL	-
+T169	-	-	|Soon Valley	Naushehra|Noushehra|Nowshera	-	Khushab|	PB	-
+T170	-	-	-	Usmanwala|Usman Wala	-	Kasur	PB	-
+T171	-	Wahdat Road	Mustafa Town	Lahore	-	Lahore	PB	-
+T172	-	-	Rawal Town	Islamabad	-	Islamabad	ICT	-
+T173	-	-	-	Muzaffarabad	-	Muzaffarabad	AJK	-
+T174	-	-	|Bakhshipul|Bakhshi Pul	Peshawar	-	Peshawar	KP	Post Office Bakhshipul|Post Office Bakhshi Pul|
+T175	-	-	-	Makli|Thatta	-	Thatta	SD	-
+T176	-	-	-	Balakot	-	Mansehra	KP	-
+T177	-	-	|Bhurban	Bhurban|Murree	-	Murree|Rawalpindi	PB	-
+T178	-	-	-	Sukkur	-	Sukkur	SD	-
+T179	-	-	-	Mingora	-	Swat	KP	-
+T180	-	-	Bath Island	Karachi	-	|Karachi South	SD	Opposite Ridge House
+T181	-	-	-	Munda	-	Lower Dir	KP	-
+T182	-	-	Gulistan-e-Johar|Gulistan e Johar	Karachi	-	Karachi East	SD	-
+T183	-	-	Multi Gardens	Islamabad	-	Islamabad	ICT	-
+T184	-	-	-	More Khunda|Mor Khunda	-	Nankana Sahib	PB	-
+T185	-	-	-	Malakwal	-	Mandi Bahauddin	PB	-
+T186	-	Kanju Road	|Old Gwado Bazar	Mingora	-	Swat	KP	|Old Gwado Bazar
+T187	-	-	|Harnoli|Hernoli	Harnoli|Hernoli|Piplan	|Piplan	Mianwali	PB	Judicial Complex|Judicial Complex Harnoli|Judicial Complex Hernoli
+T188	-	-	Hajveri Town|Hajvery Town	Lahore	-	Lahore	PB	-
+T189	-	-	-	Bhera	-	Sargodha	PB	-
+T190	-	-	-	Wan Bhachran	-	Mianwali	PB	-
+T191	-	-	University Town	Peshawar	-	Peshawar	KP	-
+T192	-	-	-	Mailsi	-	Vehari	PB	-
+T193	-	-	-	Rahim Yar Khan	-	Rahim Yar Khan	PB	-
+T194	-	-	-	Jauharabad	-	Khushab	PB	-
+T195	-	-	|Harappa Station	Chak 142/9-L|Chak 142/9L|Harappa|Harappa Station	-	Sahiwal	PB	|Harappa Station
+T196	-	-	Gulzar-e-Hijri|Gulzar e Hijri|Gulzarehijri	Karachi	-	|Karachi East|Malir	SD	-
+T197	-	-	Raza Garden	Sargodha	-	Sargodha	PB	-
+T198	-	-	-	Mian Jo Goth	-	Shikarpur	SD	-
+T199	-	-	Abbas Town	Jauharabad	-	Khushab	PB	-
+T200	-	-	-	Chitral	-	Lower Chitral|Chitral	KP	-
+T201	-	Mianwali Road	Mohallah Touheed Abad|Mohala Touheed Abad|Mohallah Tauheedabad|Touheed Abad	Talagang	-	Chakwal|Talagang	PB	-
+T202	-	-	Johar Town	Lahore	-	Lahore	PB	-
+T203	-	-	|Cantt	Rawalpindi|Rawalpindi Cantt	-	Rawalpindi	PB	-
+T204	-	-	-	Rajanpur	Rajanpur	Rajanpur	PB	-
+T205	-	-	-	Karor Lal Esan	-	Layyah	PB	-
+T206	-	-	-	Gunjial	Quaidabad	Khushab	PB	-
+T207	-	-	-	Sohbatpur	-	Sohbatpur	BL	-
+T208	-	-	-	Basirpur|Baseerpur|Baseerpure	-	Okara	PB	-
+T209	-	-	Garden Town	Sillanwali	-	Sargodha	PB	-
+T210	-	-	-	Daraban Khurd	Paroa|Prova|Parova	Dera Ismail Khan	KP	-
+T211	-	-	-	Kot Addu	Kot Addu	Muzaffargarh|Kot Addu	PB	-
+T212	-	Sillanwali Road|Silanwali Road	Hameed Town	Sargodha	-	Sargodha	PB	-
+T213	-	-	-	Chicago	-	-	-	-
+T214	-	-	|North York	North York|Toronto	-	-	-	-
+T215	-	-	Gudwal	Wah Cantt	-	Rawalpindi	PB	-
+T216	-	Arbab Road	-	Peshawar	-	Peshawar	KP	-
+T217	-	-	-	Muzaffarabad	-	Muzaffarabad	AJK	Central Bar|Central Bar Muzaffarabad
+T218	-	Ring Road|Ringroad	-	|Peshawar	-	|Peshawar	|KP	Jamil Chowk
+T219	-	-	-	Pind Dadan Khan	Pind Dadan Khan	Jhelum	PB	-
+T220	-	-	-	Saraij Gresha	-	-	-	-
+T221	-	-	Sir Syed Town	Karachi	-	|Karachi Central	SD	-
+T222	-	-	-	Kulachi	-	Dera Ismail Khan	KP	-
+T223	-	-	-	Bhakkar	-	Bhakkar	PB	-
+T224	-	-	Shadab Colony	Lahore	-	Lahore	PB	-
+T225	-	-	-	Bhalwal	Bhalwal	Sargodha	PB	-
+T226	House 118|118	-	Satellite Town Block D	Sargodha	-	Sargodha	PB	-
+T227	-	-	-	Haripur	-	Haripur	KP	-
+T228	-	-	Saudabad Malir|Saudabad	Karachi	-	Malir	SD	-
+T229	-	Phalia Road	Gulberg Town	Mandi Bahauddin	-	Mandi Bahauddin	PB	-
+T230	-	-	-	Samundri	Samundri	Faisalabad	PB	-
+T231	-	-	-	Dajal	Jampur	Rajanpur|Jampur	PB	-
+T232	-	-	-	Renala Khurd	-	Okara	PB	-
+T233	-	-	-	Etobicoke|Toronto	-	-	-	-
+T234	-	-	-	Tandlianwala	Tandlianwala	Faisalabad	PB	-
+T235	-	-	Bismillah Town	Kunri	-	Umerkot	SD	-
+T236	-	-	-	Chakrala	-	Mianwali	PB	-
+T237	-	Bhogiwal Road	Baghbanpura	Lahore	-	Lahore	PB	-
+T238	-	-	-	Feroza	-	Rahim Yar Khan	PB	-
+T239	-	-	-	Kohat	-	Kohat	KP	-
+T240	-	-	-	|Nawabshah|Shaheed Benazirabad	-	Shaheed Benazirabad	SD	-
+T241	-	Multan Road	Hassan Town	Lahore	-	Lahore	PB	-
+T242	-	-	-	Jhalay	Chakwal	Chakwal	PB	Post Office Dhudial
+T243	-	-	-	Harnoli	-	Mianwali	PB	-
+T244	-	-	-	Chak Beli Khan	-	Rawalpindi	PB	-
+T245	-	-	Saeedabad 4B Baldia Town|Baldia Town Saeedabad 4-B|Saeedabad 4-B Baldia Town	Karachi	-	Keamari|Karachi West	SD	-
+T246	-	-	|Maini	Maini|Topi	-	Swabi	KP	-
+T247	-	-	-	|Muzaffargarh	-	Muzaffargarh	PB	-
+T248	-	-	-	Pind Dadan Khan	-	Jhelum	PB	-
+T249	-	-	Mohammedi Colony	-	-	-	-	-
+T250	-	-	-	Karor Lal Esan|Karor	Karor Lal Esan|Karor	Layyah	PB	-
+T251	-	-	Kashrote	Gilgit	-	Gilgit	GB	Near Park Hotel
+T252	-	-	-	Fazilpur	-	Rajanpur	PB	-
+T253	-	-	-	Khwazakhela	-	Swat	KP	-
+T254	-	-	Raza Town	-	-	-	-	-
+T255	-	-	-	Kotla Jam	-	Bhakkar	PB	-
+T256	-	-	-	Dullewala|Dulle Wala	Darya Khan	Bhakkar	PB	-
+T257	-	-	|Bharwana	Lilla|Lilla Town	Pind Dadan Khan	Jhelum	PB	|Post Office Lilla
+T258	-	-	Bin Qasim Town	|Karachi	-	|Malir	|SD	-
+T259	-	-	-	Bannu	-	Bannu	KP	-
+T260	-	-	Korangi 4|Korangi No 4	Karachi	-	Korangi	SD	-
+T261	-	-	-	Mangrotha East|Mangrotha	Taunsa	Dera Ghazi Khan|Taunsa	PB	-
+T262	-	-	-	Kotli	-	Kotli	AJK	-
+T263	-	-	-	Kotli	-	Kotli	AJK	-
+T264	-	-	-	Usmanwala|Usman Wala	-	Kasur	PB	-
+T265	-	-	-	Renala Khurd	-	Okara	PB	-
+T266	-	-	Tarnol	Islamabad	-	Islamabad	ICT	-
+T267	-	-	-	Chian Wali|Chianwali	Kamoke	Gujranwala	PB	-
+T268	-	-	-	Dera Ismail Khan	-	Dera Ismail Khan	KP	-
+T269	-	-	-	|Muzaffargarh	-	Muzaffargarh	PB	-
+T270	-	-	-	Peshawar	-	Peshawar	KP	-
+T271	-	-	Shah Faiz Colony	Burewala	-	Vehari	PB	-
+T272	-	-	-	Taunsa|Taunsa Sharif	-	Dera Ghazi Khan|Taunsa	PB	-
+T273	-	-	|Peer Chatter Sharif	Peer Chatter Sharif|Fatehpur	-	Layyah	PB	-
+T274	-	-	-	Islamabad	-	Islamabad	ICT	-
+T275	-	-	-	Bosal Sukha	-	|Mandi Bahauddin	|PB	-
+T276	-	-	-	Mithra Bangla	Yazman	Bahawalpur	PB	-
+T277	House 1	Street 4	Gulshan Colony Ward 14|Gulshan Colony	Jampur	-	Jampur|Rajanpur	PB	-
+T278	-	-	-	|Toba Tek Singh	|Toba Tek Singh	Toba Tek Singh	PB	-
+T279	-	-	Model Town|Midel Town	Lahore	-	Lahore	PB	-
+T280	-	-	-	Charbagh	-	|Swat	|KP	-
+T281	-	-	|Lahore Cantt	Minhala Khurd|Lahore	|Lahore Cantt	Lahore	PB	|Post Office Minhala Khurd
+T282	-	-	Ibrahim Town	Khanewal	-	Khanewal	PB	-
+T283	-	-	-	Pir Mahal	-	Toba Tek Singh	PB	-
+T284	-	-	Zafarabad	Dera Ismail Khan	-	Dera Ismail Khan	KP	-
+T285	-	-	-	Pattoki	-	Kasur	PB	-
+T286	-	-	-	Gojra	-	Toba Tek Singh	PB	-
+T287	-	-	-	Darya Khan	Darya Khan	Bhakkar	PB	-
+T288	-	-	-	Bhakkar	-	Bhakkar	PB	-
+T289	-	-	-	Jaranwala	Jaranwala	Faisalabad	PB	-
+T290	-	-	-	Wah Cantt	Taxila	Rawalpindi	PB	-
+T291	-	-	-	Bhawana	-	Chiniot	PB	-
+T292	-	-	-	Faisalabad	-	Faisalabad	PB	-
+T293	-	-	Ghulam Muhammad Abad	Faisalabad	-	Faisalabad	PB	-
+T294	-	-	-	Thandkoi	-	|Swabi	|KP	|Post Office Thandkoi
+T295	-	-	-	Kasur	-	Kasur	PB	-
+T296	-	-	Mohallah Sultaniya	Paharpur	Paharpur	Dera Ismail Khan	KP	-
+T297	-	-	-	Pindi Gheb	-	Attock	PB	-
+T298	-	-	-	Shorkot	-	Jhang	PB	-
+T299	-	-	-	Bhagtanwala	-	|Sargodha	|PB	-
+T300	-	-	College Colony	|Dir	-	Upper Dir	KP	-
+T301	-	Daewoo Road|Dawoo Road	-	Faisalabad	-	Faisalabad	PB	-
+T302	-	-	-	Dheedowali	Daska	Sialkot	PB	-
+T303	-	-	Ghulam Bhatti Colony|Gulam Bhttti Kaloni|Gulam Bhatti Colony	-	-	-	-	-
+T304	-	-	-	Khanpur	-	Rahim Yar Khan	PB	-
+T305	-	-	-	Sialkot	Sialkot	Sialkot	PB	-
+T306	-	-	-	Dera Ghazi Khan	-	Dera Ghazi Khan	PB	-
+T307	-	-	Shah Jamal|Shajamal|	|Lahore|Shah Jamal	-	|Lahore	|PB	-
+T308	-	-	Sector H-8|H-8	Islamabad	-	Islamabad	ICT	Higher Education Commission|Statistical Information Unit Higher Education Commission
+T309	-	-	Gadap Town Ayub Goth|Ayub Goth	Karachi	-	Malir	SD	-
+T310	-	-	Malir	Karachi	-	Malir	SD	-
+T311	-	-	-	Quaidabad	-	Khushab	PB	-
+T312	-	-	Mian Muhammad Town|Miana Mohammad Town	Mirpur	-	Mirpur	AJK	-
+T313	-	-	-	Khurrianwala	-	Faisalabad	PB	-
+T314	-	-	Surjani Town|Surjani Town North Karachi	Karachi	-	|Karachi West|Karachi Central	SD	-
+T315	-	-	-	Damas	-	-	-	-
+T316	-	-	|Habibabad	Therhi	-	|Khairpur	|SD	-
+T317	-	-	Satellite Town	Khushab	-	Khushab	PB	-
+T318	-	-	-	Kamra|Kamra Cantt	-	Attock	PB	-
+T319	-	-	-	Darra Adam Khel	-	Kohat|	KP	-
+D000	-	-	-	Timergara	-	Lower Dir	KP	-
+D001	-	-	Gulistan-e-Johar|Gulistan e Jauhar	Karachi	-	Karachi East	SD	-
+D002	-	-	-	Faiz Ganj|Faizgunj	Faiz Ganj|Faizgunj	Khairpur	SD	-
+D003	-	-	Hussain Abad Colony|Colony Hussan Abad|Hussan Abad Colony	Latambar	Karak	Karak	KP	Post Office Latambar|
+D004	-	-	-	Gujrat	Gujrat	Gujrat	PB	-
+D005	-	-	Bahria Town Overseas B|Bahria Town Overseas-B	Lahore	-	Lahore	PB	-
+D006	-	-	-	Dahranwala	Chishtian	Bahawalnagar	PB	-
+D007	-	-	-	-	-	-	-	Fateh Chowk
+D008	-	Sial Baz Road	-	-	-	-	-	Near Askari Masjid
+D009	-	University Road	Akbar Town Danish Abad|Akbar Town	-	-	-	-	-
+D010	-	-	-	Sambrial	-	Sialkot	PB	-
+D011	-	-	-	Renala Khurd|Renala	Renala Khurd|Renala	Okara	PB	-
+D012	-	-	-	Waulah	-	Chakwal	PB	-
+D013	-	-	-	Pahrianwali	-	-	-	Post Office Pahrianwali
+D014	-	-	-	Hub	-	Hub	BL	-
+D015	-	-	-	Ahmedpur East	-	Bahawalpur	PB	-
+D016	-	-	-	Makhdumpur Pahoran	-	Khanewal	PB	-
+D017	-	-	-	-	-	-	-	Adha Stop|Adda Stop
+D018	-	-	-	Karak	Karak	Karak	KP	-
+D019	-	-	-	Gojra	Gojra	Toba Tek Singh	PB	-
+D020	-	-	-	Head Rajkan	-	Bahawalpur	PB	-
+D021	-	-	Sawam Camp	-	-	-	-	-
+D022	-	-	Saddar	Peshawar	-	Peshawar	KP	-
+D023	DROP
+D024	-	Baidian Road	-	Lahore	-	Lahore	PB	-
+D025	-	-	-	Eminabad	-	Gujranwala	PB	-
+D026	-	-	-	Dhudial	Chakwal	Chakwal	PB	-
+D027	-	-	-	Mandi Bahauddin	-	Mandi Bahauddin	PB	-
+D028	-	-	-	Sambrial	Sambrial	Sialkot	PB	-
+D029	-	-	-	Chak 2 DB	Piplan	Mianwali	PB	Post Office Chak 4 DB
+D030	-	-	-	Muridke	-	Sheikhupura	PB	-
+D031	-	-	|Nahaqi	Nahaqi|Daudzai	-	|Peshawar	|KP	-
+D032	-	-	-	Samundri	Samundri	Faisalabad	PB	-
+D033	-	Abul Hassan Isphani Road|Abul Hasan Isphahani Road	-	Karachi	-	-	SD	-
+D034	-	-	SITE Town|Site Town	Karachi	-	|Karachi West|Keamari	SD	-
+D035	-	-	-	Nowshera Virkan	-	Gujranwala	PB	-
+D036	-	-	-	Liaquatpur	-	Rahim Yar Khan	PB	-
+D037	-	-	-	Lisbon|Lisboa	-	-	-	-
+D038	-	-	-	Harnoli	-	Mianwali	PB	-
+D039	-	-	Sihala	Islamabad	-	Islamabad	ICT	-
+D040	-	-	Academy Town	Peshawar	-	Peshawar	KP	-
+D041	-	-	Mills Officer Colony	Bhakkar	-	Bhakkar	PB	-
+D042	-	-	-	Layyah	-	Layyah	PB	-
+D043	-	-	-	Malikpora	Leepa	Hattian Bala	AJK	Post Office Malikpora
+D044	-	-	-	Mandi Bahauddin	-	Mandi Bahauddin	PB	-
+D045	-	-	-	Thari Mirwah	-	Khairpur	SD	-
+D046	-	-	-	Basti Tindni	Kahror Pakka	Lodhran	PB	-
+D047	-	-	Khalabat Township	Haripur	-	Haripur	KP	-
+D048	-	-	-	Thull	-	Jacobabad	SD	-
+D049	-	-	-	Mardan	-	Mardan	KP	Rescue 1122 Station Town Hall|Rescue1122 Station Town Hall
+D050	-	-	New Green Town Mohallah Ghazi Abad|New Green Town Mohala Ghazi Abad	Faisalabad	-	Faisalabad	PB	-
+D051	-	-	-	Islamabad	-	Islamabad	ICT	-
+D052	-	-	-	Sheikhupura	-	Sheikhupura	PB	-
+D053	-	-	-	Balaqa Singh	-	-	-	Post Office Balaqa Singh
+D054	-	-	Bagdada	Mardan	-	Mardan	KP	-
+D055	-	-	-	Shahpur Sadar|Shahpur	-	Sargodha	PB	-
+D056	-	Jail Road	-	Sargodha	-	Sargodha	PB	-
+D057	-	-	-	Kallur Kot	Kallur Kot	Bhakkar	PB	-
+D058	-	-	-	Swabi	-	Swabi	KP	-
+D059	-	-	-	Sukkur	-	Sukkur	SD	-
+D060	-	-	Marghazar Colony	Lahore	-	Lahore	PB	-
+D061	-	-	|Marmandi Azim	Marmandi Azim|Serai Naurang	-	Lakki Marwat	KP	-
+D062	-	-	-	Mailsi	-	Vehari	PB	-
+D063	-	-	-	Sohawa	-	Jhelum	PB	-
+D064	-	-	-	Zahir Pir|Khanpur	-	Rahim Yar Khan	PB	-
+D065	-	-	Mohallah Gulab Jan Kally|Gulab Jan Kally	Tangi	Tangi	Charsadda	KP	Post Office Dhakki
+D066	-	-	Gulberg Town	Raiwind	-	Lahore	PB	-
+D067	-	-	-	Rawat	-	Rawalpindi	PB	-
+D068	-	-	-	Dewsbury	-	-	-	-
+D069	-	-	-	Skardu|Shigar	-	Shigar|Skardu	GB	-
+D070	-	Saidu Sharif Road	-	Mingora	-	Swat	KP	-
+D071	-	-	-	Dadyal	-	Mirpur	AJK	-
+D072	-	Adyala Road	Khayaban-e-Jinnah|Khayaban e Jinnah	Rawalpindi	-	Rawalpindi	PB	-
+D073	-	-	-	Kallar Syedan	-	Rawalpindi	PB	-
+D074	-	-	-	Diplo	-	Tharparkar	SD	-
+D075	-	-	-	Tando Soomro	-	Tando Allahyar	SD	-
+D076	-	-	-	Paharpur	Paharpur	Dera Ismail Khan	KP	-
+D077	-	-	-	|Washuk	-	Washuk	BL	-
+D078	-	-	-	Hasan Abdal	-	Attock	PB	-
+D079	-	-	-	Jhang|Jhang Sadar	-	Jhang	PB	-
+D080	-	-	-	Bhera	-	Sargodha	PB	-
+D081	-	-	-	Chowk Azam	-	Layyah	PB	-
+D082	-	-	Saddar Cantt|Saddar	Lahore	-	Lahore	PB	-
+D083	-	-	-	Choa Saidan Shah	-	Chakwal	PB	-
+D084	-	-	Sheikheen Town	Hangu	-	Hangu	KP	-
+D085	-	-	-	Renala Khurd	-	Okara	PB	-
+D086	-	-	-	Shahpur	Shahpur	Sargodha	PB	-
+D087	-	-	Gulshan-e-Iqbal Town|Gulshan-e-Iqbal	Karachi	-	Karachi East	SD	-
+D088	-	-	Basti Roshan Abad|Basti Roshanabad	Gogera	-	Okara	PB	-
+D089	-	-	New Satellite Town	Sargodha	-	Sargodha	PB	-
+D090	-	-	Sethi Town	-	-	-	-	Haji Camp
+D091	-	-	-	Jauharabad	-	Khushab	PB	-
+D092	-	-	-	Sohbatpur	-	Sohbatpur	BL	-
+D093	-	-	Gulberg II|Gulberg 2	Lahore	-	Lahore	PB	-
+D094	-	-	-	Bagh	-	Bagh	AJK	-
+D095	-	-	-	Thull	-	Jacobabad	SD	-
+D096	-	-	-	Mandi Ahmadabad|Ahmadabad	-	|Okara	|PB	-
+D097	-	-	-	Ghazi	Ghazi	Haripur	KP	-
+D098	-	-	Korangi 3	|Karachi	-	|Korangi	|SD	-
+D099	-	-	Zafar Colony	Rahim Yar Khan	-	Rahim Yar Khan	PB	-
+D100	-	-	-	Marghuz	-	Swabi	KP	-
+D101	-	-	-	Muridke	-	Sheikhupura	PB	-
+D102	-	-	-	Mir Ali	-	North Waziristan	KP	-
+D103	-	-	-	Sui	-	Dera Bugti	BL	Sui Gas Field
+D104	-	-	-	Kallur Kot	-	Bhakkar	PB	-
+D105	-	-	-	Lal Sohanra	-	Bahawalpur	PB	-
+D106	-	-	-	Kot Radha Kishan	-	Kasur	PB	-
+D107	-	-	-	|Tank	-	Tank	KP	-
+D108	-	-	Hamza Town New Abadi|Hamza Town	Bhara Kahu	-	Islamabad	ICT	Near Al Kausar Madrassa|Near Al Kusar Madrassa
+D109	-	-	-	Rehmani Khel	Paharpur	Dera Ismail Khan	KP	-
+D110	-	-	-	Khanpur	-	Rahim Yar Khan	PB	-
+D111	-	-	-	|Gujrat	Gujrat	Gujrat	PB	-
+D112	-	-	Gulistan Colony Mustafa Abad|Gulistan Colony	Lahore	-	Lahore	PB	-
+D113	-	-	-	Dera Ismail Khan	-	Dera Ismail Khan	KP	-
+D114	-	-	-	Kamar Mushani	-	Mianwali	PB	-
+D115	-	-	-	Chowk Shaheedan|Chok Shaheedan	-	Multan	PB	-
+D116	-	-	-	Rawalpindi	-	Rawalpindi	PB	-
+D117	-	-	-	Lalamusa	-	Gujrat	PB	-
+D118	-	-	-	Kandiaro	Kandiaro	Naushahro Feroze	SD	-
+D119	-	-	Hayatabad	Peshawar	-	Peshawar	KP	-

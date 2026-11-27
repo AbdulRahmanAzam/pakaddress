@@ -1,0 +1,21 @@
+FROM ./pakaddress-qwen3-1.7b-Q4_K_M.gguf
+
+# Same chat format the model was trained with: ChatML with an empty thinking block (non-thinking mode).
+TEMPLATE """{{- if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{- range .Messages }}{{- if eq .Role "user" }}<|im_start|>user
+{{ .Content }}<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+{{ else if eq .Role "assistant" }}{{ .Content }}<|im_end|>
+{{ end }}{{- end }}"""
+
+SYSTEM """You parse Pakistani delivery addresses written in English, Roman Urdu or Urdu. Return only one JSON object with exactly these keys: house, street, area, city, tehsil, district, province, landmark. Use null when a value is missing. Rules: city is the most specific settlement (city, town, village or chak); tehsil only when the text states it; district is the stated district or the district the city is in; province is one of Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan, Islamabad Capital Territory, Gilgit-Baltistan, Azad Kashmir, or null outside Pakistan. Fix spelling and write place names in standard English spelling."""
+
+PARAMETER temperature 0
+PARAMETER num_ctx 1024
+PARAMETER num_predict 160
+PARAMETER stop "<|im_end|>"

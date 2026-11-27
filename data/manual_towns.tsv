@@ -1,0 +1,520 @@
+# name|district|province|common spellings / aliases (comma separated)
+# Curated from general knowledge of Pakistani towns that GeoNames lists without population.
+# district may be empty when a city spans several districts (Karachi).
+Karachi||SD|khi,krachi,karachii,karachi city
+Islamabad|Islamabad|ICT|isb,islambad,islam abad,isl,isld
+Rawalpindi|Rawalpindi|PB|pindi,rwp,rawal pindi,rawalpendi
+Lahore|Lahore|PB|lhr,lahor,lahore city
+Faisalabad|Faisalabad|PB|fsd,faisalbad,faislabad,lyallpur
+Peshawar|Peshawar|KP|pesh,peshwar,pishawar
+Quetta|Quetta|BL|queta,kwetta
+Multan|Multan|PB|mltn,multaan
+Hyderabad|Hyderabad|SD|hyd,hydrabad,haiderabad
+Gujranwala|Gujranwala|PB|grw,gujranwal,gujranwalla
+Sialkot|Sialkot|PB|skt,sialkoot
+Wah Cantt|Rawalpindi|PB|wah,wah cant,wah cantonment,wah can't
+Taxila|Rawalpindi|PB|texila,taxilla
+Lalamusa|Gujrat|PB|lala musa,lalamoosa
+Batkhela|Malakand|KP|bat khela
+Mirpur|Mirpur|AJK|mirpur ajk,mirpur azad kashmir
+Mirpur Mathelo|Ghotki|SD|mirpur mathelo,mirpir mathelo
+Mirpur Khas|Mirpur Khas|SD|mirpurkhas,mirpur khaas
+Gagoo Mandi|Vehari|PB|gaggo mandi,gagu mandi
+Thull|Jacobabad|SD|thul
+Kallur Kot|Bhakkar|PB|kalurkot,kallurkot,kalur kot
+Warburton|Nankana Sahib|PB|warbarton
+Juglot|Gilgit|GB|jaglot,jagloot
+Wazirabad|Wazirabad|PB|wazir abad
+Kamoke|Gujranwala|PB|kamoki,kamonki
+Muridke|Sheikhupura|PB|mureedke,muridkay
+Sadiqabad|Rahim Yar Khan|PB|sadiq abad
+Khanpur|Rahim Yar Khan|PB|khan pur
+Liaquatpur|Rahim Yar Khan|PB|liaqatpur,liaquat pur
+Ahmedpur East|Bahawalpur|PB|ahmadpur east,ahmed pur sharqia,ahmedpur sharqia
+Hasilpur|Bahawalpur|PB|hasil pur
+Chishtian|Bahawalnagar|PB|chishtian mandi
+Burewala|Vehari|PB|bure wala,burewaala
+Mailsi|Vehari|PB|mailsi city
+Arifwala|Pakpattan|PB|arif wala
+Depalpur|Okara|PB|dipalpur
+Renala Khurd|Okara|PB|renala
+Pattoki|Kasur|PB|patoki
+Chunian|Kasur|PB|chunia
+Kot Radha Kishan|Kasur|PB|kot radha kishen
+Raiwind|Lahore|PB|raiwand,raiwind city
+Sharaqpur|Sheikhupura|PB|sharaqpur sharif
+Ferozewala|Sheikhupura|PB|ferozwala
+Nankana Sahib|Nankana Sahib|PB|nankana
+Shahkot|Nankana Sahib|PB|shah kot
+Sangla Hill|Nankana Sahib|PB|sangla
+Jaranwala|Faisalabad|PB|jarranwala
+Samundri|Faisalabad|PB|samundari,samundry
+Tandlianwala|Faisalabad|PB|tandlian wala
+Chak Jhumra|Faisalabad|PB|chak jhumra
+Gojra|Toba Tek Singh|PB|gojjra,gojrah
+Kamalia|Toba Tek Singh|PB|kamaliya
+Pir Mahal|Toba Tek Singh|PB|peer mahal
+Toba Tek Singh|Toba Tek Singh|PB|tts,toba,toba tek sing
+Jhang|Jhang|PB|jhang sadar
+Shorkot|Jhang|PB|shor kot
+Chiniot|Chiniot|PB|chinyot
+Bhawana|Chiniot|PB|bhowana
+Lalian|Chiniot|PB|lalyan
+Sargodha|Sargodha|PB|srg,sargoda
+Bhalwal|Sargodha|PB|bhalwaal
+Sillanwali|Sargodha|PB|silanwali,sillanwali
+Kot Momin|Sargodha|PB|kotmomin
+Shahpur|Sargodha|PB|shah pur
+Sahiwal|Sahiwal|PB|sahiwaal
+Chichawatni|Sahiwal|PB|chicha watni
+Khushab|Khushab|PB|khoshab
+Jauharabad|Khushab|PB|joharabad,jauhar abad
+Quaidabad|Khushab|PB|qaidabad
+Noorpur Thal|Khushab|PB|nurpur thal
+Mianwali|Mianwali|PB|mianwaali
+Isa Khel|Mianwali|PB|esakhel,isakhel
+Piplan|Mianwali|PB|piplaan
+Kalabagh|Mianwali|PB|kala bagh
+Bhakkar|Bhakkar|PB|bakhar
+Darya Khan|Bhakkar|PB|darya khaan
+Layyah|Layyah|PB|leiah,layya
+Chaubara|Layyah|PB|choubara
+Muzaffargarh|Muzaffargarh|PB|muzafargarh,mzg
+Alipur|Muzaffargarh|PB|ali pur
+Jatoi|Muzaffargarh|PB|jatoi city
+Kot Addu|Kot Addu|PB|kotaddu
+Dera Ghazi Khan|Dera Ghazi Khan|PB|dg khan,d.g khan,dgk,dera ghazi khan
+Taunsa|Taunsa|PB|tonsa,taunsa sharif
+Rajanpur|Rajanpur|PB|rajan pur
+Jampur|Jampur|PB|jam pur
+Lodhran|Lodhran|PB|lodhraan
+Kahror Pakka|Lodhran|PB|kehror pakka,kahror pacca
+Dunyapur|Lodhran|PB|duniya pur
+Khanewal|Khanewal|PB|khanewaal
+Kabirwala|Khanewal|PB|kabir wala
+Mian Channu|Khanewal|PB|mian chanu,mianchannu
+Jahanian|Khanewal|PB|jahaniyan
+Shujabad|Multan|PB|shuja abad
+Jalalpur Pirwala|Multan|PB|jalal pur pirwala
+Vehari|Vehari|PB|vihari
+Pakpattan|Pakpattan|PB|pakpatan
+Okara|Okara|PB|okarah
+Kasur|Kasur|PB|qasur
+Sheikhupura|Sheikhupura|PB|shekhupura,sheikhupora
+Hafizabad|Hafizabad|PB|hafiz abad
+Pindi Bhattian|Hafizabad|PB|pindi bhatian
+Mandi Bahauddin|Mandi Bahauddin|PB|mandi bahaudin,mandi bhauddin,mb din,m.b din,mandi baha ud din
+Phalia|Mandi Bahauddin|PB|phalia city
+Malakwal|Mandi Bahauddin|PB|malakwaal
+Gujrat|Gujrat|PB|gujraat
+Kharian|Gujrat|PB|khariyan
+Sarai Alamgir|Gujrat|PB|sara-e-alamgir,sarai alamgeer
+Dinga|Gujrat|PB|dinga city
+Jalalpur Jattan|Gujrat|PB|jalal pur jattan
+Kunjah|Gujrat|PB|kunja
+Jhelum|Jhelum|PB|jehlum
+Dina|Jhelum|PB|deena
+Pind Dadan Khan|Jhelum|PB|pd khan
+Sohawa|Jhelum|PB|sohawa city
+Chakwal|Chakwal|PB|chakwaal
+Talagang|Talagang|PB|tala gang
+Choa Saidan Shah|Chakwal|PB|choa saidan shah
+Attock|Attock|PB|campbellpur,atock
+Hasan Abdal|Attock|PB|hassan abdal
+Fateh Jang|Attock|PB|fatehjang
+Pindi Gheb|Attock|PB|pindigheb
+Jand|Attock|PB|jand city
+Hazro|Attock|PB|hazru
+Murree|Murree|PB|mari,muree
+Kahuta|Rawalpindi|PB|kahota
+Kallar Syedan|Rawalpindi|PB|kallar sayedan
+Gujar Khan|Rawalpindi|PB|gujjar khan,gujarkhan
+Kotli Sattian|Murree|PB|kotli satian
+Narowal|Narowal|PB|narowaal
+Shakargarh|Narowal|PB|shakar garh
+Zafarwal|Narowal|PB|zafar wal
+Daska|Sialkot|PB|daskah
+Sambrial|Sialkot|PB|sambriyal
+Pasrur|Sialkot|PB|pasroor
+Nowshera Virkan|Gujranwala|PB|naushera virkan
+Ali Pur Chatha|Wazirabad|PB|alipur chatha,ali pur chatta
+Bahawalpur|Bahawalpur|PB|bwp,bahawal pur
+Yazman|Bahawalpur|PB|yazman mandi
+Bahawalnagar|Bahawalnagar|PB|bahawal nagar
+Haroonabad|Bahawalnagar|PB|haroon abad,harunabad
+Fort Abbas|Bahawalnagar|PB|fort abbass
+Minchinabad|Bahawalnagar|PB|minchin abad
+Faqirwali|Bahawalnagar|PB|faqir wali
+Rahim Yar Khan|Rahim Yar Khan|PB|ryk,r.y khan,raheem yar khan,rahimyar khan
+Sukkur|Sukkur|SD|sukker,sukhar
+Rohri|Sukkur|SD|rohri city
+Pano Aqil|Sukkur|SD|pano akil
+Larkana|Larkana|SD|larkano,larkana city
+Ratodero|Larkana|SD|rato dero
+Dokri|Larkana|SD|dokri city
+Shikarpur|Shikarpur|SD|shikar pur
+Garhi Yasin|Shikarpur|SD|garhi yaseen
+Jacobabad|Jacobabad|SD|jacob abad
+Kashmore|Kashmore|SD|kashmor
+Kandhkot|Kashmore|SD|kand kot
+Ghotki|Ghotki|SD|ghotki city
+Daharki|Ghotki|SD|dharki
+Ubauro|Ghotki|SD|ubaro
+Khairpur|Khairpur|SD|khairpur mirs,khairpur mir's
+Gambat|Khairpur|SD|gambat city
+Kot Diji|Khairpur|SD|kotdiji
+Nawabshah|Shaheed Benazirabad|SD|nawab shah,benazirabad
+Sakrand|Shaheed Benazirabad|SD|sakrand city
+Daur|Shaheed Benazirabad|SD|daur city
+Naushahro Feroze|Naushahro Feroze|SD|naushahro firoz,nausheroferoz,noshero feroz
+Moro|Naushahro Feroze|SD|moro city
+Dadu|Dadu|SD|daadu
+Mehar|Dadu|SD|mehar city
+Sehwan|Jamshoro|SD|sehwan sharif
+Jamshoro|Jamshoro|SD|jamshoro city
+Kotri|Jamshoro|SD|kotri city
+Hala|Matiari|SD|hala city
+Matiari|Matiari|SD|matiyari
+Tando Allahyar|Tando Allahyar|SD|tando allah yar
+Tando Muhammad Khan|Tando Muhammad Khan|SD|tando mohammad khan,tando m khan
+Tando Adam|Sanghar|SD|tando adam khan
+Shahdadpur|Sanghar|SD|shahdad pur
+Sanghar|Sanghar|SD|sangar
+Badin|Badin|SD|badeen
+Matli|Badin|SD|matli city
+Talhar|Badin|SD|talhar city
+Thatta|Thatta|SD|tatta
+Makli|Thatta|SD|makli city
+Sujawal|Sujawal|SD|sajawal
+Mithi|Tharparkar|SD|mithi city
+Umerkot|Umerkot|SD|umar kot,umarkot
+Qambar|Qambar Shahdadkot|SD|kamber,qamber
+Shahdadkot|Qambar Shahdadkot|SD|shahdad kot
+Mardan|Mardan|KP|mardaan
+Takht Bhai|Mardan|KP|takhtbhai
+Katlang|Mardan|KP|katlang city
+Charsadda|Charsadda|KP|charsada
+Tangi|Charsadda|KP|tangi city
+Nowshera|Nowshera|KP|naushera,noshera
+Risalpur|Nowshera|KP|risalpur cantt
+Pabbi|Nowshera|KP|pabbi city
+Swabi|Swabi|KP|swabi city
+Topi|Swabi|KP|topi city
+Kohat|Kohat|KP|kohaat
+Hangu|Hangu|KP|hangu city
+Karak|Karak|KP|karak city
+Bannu|Bannu|KP|banu
+Lakki Marwat|Lakki Marwat|KP|laki marwat,lakki
+Dera Ismail Khan|Dera Ismail Khan|KP|di khan,d.i khan,dikhan,dera ismail khan
+Paharpur|Dera Ismail Khan|KP|pahar pur
+Kulachi|Dera Ismail Khan|KP|kulachi city
+Tank|Tank|KP|taank
+Abbottabad|Abbottabad|KP|abbotabad,atd,abtabad
+Havelian|Abbottabad|KP|haveliyan
+Mansehra|Mansehra|KP|manshera,mansera
+Balakot|Mansehra|KP|bala kot
+Oghi|Mansehra|KP|oghi city
+Haripur|Haripur|KP|hari pur
+Khanpur KP|Haripur|KP|khanpur haripur
+Battagram|Battagram|KP|batagram
+Thakot|Battagram|KP|thakot city
+Alpuri|Shangla|KP|alpurai
+Besham|Shangla|KP|besham city
+Mingora|Swat|KP|mingawara,mingora city
+Saidu Sharif|Swat|KP|saidu
+Matta|Swat|KP|matta swat
+Kabal|Swat|KP|kabal swat
+Khwazakhela|Swat|KP|khwaza khela
+Bahrain|Swat|KP|bahrain swat
+Timergara|Lower Dir|KP|timergarah,timargara
+Chakdara|Lower Dir|KP|chakdarra
+Dir|Upper Dir|KP|dir city,dir upper
+Chitral|Lower Chitral|KP|chitral city
+Daggar|Buner|KP|dagar
+Khar|Bajaur|KP|khar bajaur
+Parachinar|Kurram|KP|para chinar
+Landi Kotal|Khyber|KP|landikotal
+Jamrud|Khyber|KP|jamrod
+Miranshah|North Waziristan|KP|miran shah
+Wana|Lower South Waziristan|KP|wana city
+Dera Murad Jamali|Nasirabad|BL|dm jamali
+Dera Allah Yar|Jaffarabad|BL|dera allahyar
+Usta Muhammad|Usta Muhammad|BL|usta mohammad
+Sibi|Sibi|BL|sibbi
+Zhob|Zhob|BL|zhob city
+Loralai|Loralai|BL|lorlai
+Khuzdar|Khuzdar|BL|khuzdaar
+Turbat|Kech|BL|turbat city
+Gwadar|Gwadar|BL|gawadar
+Pasni|Gwadar|BL|pasni city
+Chaman|Chaman|BL|chaman city
+Pishin|Pishin|BL|pashin
+Mastung|Mastung|BL|mastung city
+Kalat|Kalat|BL|qalat
+Hub|Hub|BL|hub chowki,hub city
+Muslim Bagh|Qila Saifullah|BL|muslimbagh
+Qila Saifullah|Qila Saifullah|BL|killa saifullah,qilla saifullah
+Nushki|Nushki|BL|noshki
+Dalbandin|Chagai|BL|dalbandeen
+Panjgur|Panjgur|BL|panjgoor
+Gilgit|Gilgit|GB|gilgit city
+Skardu|Skardu|GB|iskardu
+Chilas|Diamer|GB|chilas city
+Aliabad|Hunza|GB|aliabad hunza
+Karimabad|Hunza|GB|karimabad hunza
+Khaplu|Ghanche|GB|khapalu
+Gahkuch|Ghizer|GB|gakuch
+Astore|Astore|GB|astor
+Muzaffarabad|Muzaffarabad|AJK|mzd,muzafarabad
+Kotli|Kotli|AJK|kotli ajk
+Bhimber|Bhimber|AJK|bhimbar
+Dadyal|Mirpur|AJK|dadial
+Rawalakot|Poonch|AJK|rawlakot,rawala kot
+Bagh|Bagh|AJK|bagh ajk
+Pallandri|Sudhanoti|AJK|palandri
+Athmuqam|Neelum|AJK|athmuqam city
+Hattian Bala|Hattian Bala|AJK|hattian
+Forward Kahuta|Haveli|AJK|haveli kahuta,kahuta haveli
+# --- batch 2: more well-known towns (general knowledge)
+Rawat|Rawalpindi|PB|rawat city
+Gogera|Okara|PB|gogira
+Chowk Azam|Layyah|PB|chok azam,chowk aazam
+Marghuz|Swabi|KP|marghoz
+Dhudial|Chakwal|PB|dhudyal,dhudial city
+Bhara Kahu|Islamabad|ICT|bharakahu,bharah khu
+Lal Sohanra|Bahawalpur|PB|lal suhanra
+Chowk Shaheedan|Multan|PB|chok shaheedan
+Tando Soomro|Tando Allahyar|SD|tando somro
+Head Rajkan|Bahawalpur|PB|head rajkaan
+Chenab Nagar|Chiniot|PB|rabwah,chanab nagar
+Ghakhar Mandi|Gujranwala|PB|ghakhar,gakhar mandi
+Qila Didar Singh|Gujranwala|PB|qila didar sing,kila didar singh
+Eminabad|Gujranwala|PB|aminabad
+Kot Abdul Malik|Sheikhupura|PB|kot abdul malik city
+Safdarabad|Sheikhupura|PB|safdar abad
+Mandi Shah Jiwana|Jhang|PB|shah jiwana
+Athara Hazari|Jhang|PB|18 hazari,atharan hazari
+Ahmedpur Sial|Jhang|PB|ahmad pur sial
+Sanawan|Kot Addu|PB|sanawan city
+Chowk Sarwar Shaheed|Kot Addu|PB|chowk sarwar shaheed city
+Karor Lal Esan|Layyah|PB|karor,kot lal esan,karor lal eesan
+Fatehpur|Layyah|PB|fateh pur
+Wan Bhachran|Mianwali|PB|wan bachran
+Kundian|Mianwali|PB|kundiyan
+Harnoli|Mianwali|PB|hernoli
+Kamar Mushani|Mianwali|PB|kamar mashani
+Daud Khel|Mianwali|PB|dawood khel
+Mankera|Bhakkar|PB|mankira
+Dullewala|Bhakkar|PB|dulle wala
+Kotla Jam|Bhakkar|PB|kotla jaam
+Bhera|Sargodha|PB|bhera city
+Jhawarian|Sargodha|PB|jhawrian
+Midh Ranjha|Sargodha|PB|mid ranjha
+Phularwan|Sargodha|PB|phularwan city
+Mitha Tiwana|Khushab|PB|mitha tiwana city
+Naushehra|Khushab|PB|noushehra,naushera soon valley
+Hadali|Khushab|PB|hadali city
+Lawa|Talagang|PB|lawa city
+Kallar Kahar|Chakwal|PB|kalar kahar
+Balkassar|Chakwal|PB|bal kassar
+Basal|Attock|PB|basal city
+Kamra|Attock|PB|kamra cantt
+Mandra|Rawalpindi|PB|mandrah
+Chak Beli Khan|Rawalpindi|PB|chak bailey khan
+Bhurban|Murree|PB|bhurbun
+Ghora Gali|Murree|PB|ghoragali
+Dhamial|Rawalpindi|PB|dhamyal,dhmyal
+Adyala|Rawalpindi|PB|adiala
+Kotli Loharan|Sialkot|PB|kotli loharan city
+Begowala|Sialkot|PB|begoowala
+Chawinda|Sialkot|PB|chawinda city
+Badiana|Sialkot|PB|badiana city
+Uggoki|Sialkot|PB|ugoki
+Narang Mandi|Narowal|PB|narang
+Baddomalhi|Narowal|PB|badomalhi
+Qadirabad|Mandi Bahauddin|PB|qadir abad
+Kuthiala Sheikhan|Mandi Bahauddin|PB|kuthiala
+Bosal Sukha|Mandi Bahauddin|PB|bosal sukha city
+Rajana|Toba Tek Singh|PB|rajana city
+Khurrianwala|Faisalabad|PB|khurianwala
+Dijkot|Faisalabad|PB|dijkot city
+Mamukanjan|Faisalabad|PB|mamu kanjan
+Satiana|Faisalabad|PB|satyana
+Lundianwala|Faisalabad|PB|lundian wala
+Harappa|Sahiwal|PB|harrapa,harappa station
+Noorshah|Sahiwal|PB|noor shah
+Kassowal|Sahiwal|PB|kasowal
+Iqbalnagar|Sahiwal|PB|iqbal nagar
+Basirpur|Okara|PB|baseerpur
+Haveli Lakha|Okara|PB|haveli lakkha
+Hujra Shah Muqeem|Okara|PB|hujra,hujra shah muqim
+Mandi Ahmadabad|Okara|PB|ahmadabad mandi
+Usmanwala|Kasur|PB|usman wala
+Khudian|Kasur|PB|khudian khas
+Mustafabad|Kasur|PB|mustafa abad,lalyani
+Ellahabad|Kasur|PB|ellah abad,elahabad
+Mananwala|Sheikhupura|PB|manan wala
+Tulamba|Khanewal|PB|tulumba
+Makhdumpur Pahoran|Khanewal|PB|makhdoom pur,makhdumpur
+Abdul Hakim|Khanewal|PB|abdul hakeem
+Sarai Sidhu|Khanewal|PB|sarai sidhu city
+Luddan|Vehari|PB|ludan
+Machiwal|Vehari|PB|machhiwal
+Tibba Sultanpur|Vehari|PB|tibba sultan pur
+Karampur|Vehari|PB|karam pur
+Qabula|Pakpattan|PB|qabula sharif
+Noorpur|Pakpattan|PB|noor pur
+Adda Pul Bagar|Lodhran|PB|pul bagar
+Qadirpur Raan|Multan|PB|qadir pur ran
+Makhdoom Rasheed|Multan|PB|makhdum rashid
+Basti Malook|Multan|PB|basti maluk
+Khanqah Sharif|Bahawalpur|PB|khanqah sharif city
+Uch Sharif|Bahawalpur|PB|uch,ucch sharif
+Dera Nawab Sahib|Bahawalpur|PB|dera nawab
+Mubarakpur|Bahawalpur|PB|mubarak pur
+Samasatta|Bahawalpur|PB|samma satta
+Donga Bonga|Bahawalnagar|PB|dunga bunga
+Feroza|Rahim Yar Khan|PB|ferozah
+Zahir Pir|Rahim Yar Khan|PB|zahirpir
+Khanbela|Rahim Yar Khan|PB|khan bela
+Tranda Muhammad Panah|Rahim Yar Khan|PB|trinda
+Kot Samaba|Rahim Yar Khan|PB|kot sumaba
+Sakhi Sarwar|Dera Ghazi Khan|PB|sakhi sarwer
+Kot Chutta|Dera Ghazi Khan|PB|kot chuttah
+Choti Zareen|Dera Ghazi Khan|PB|choti
+Fort Munro|Dera Ghazi Khan|PB|fort monro
+Dajal|Rajanpur|PB|dajjal
+Fazilpur|Rajanpur|PB|fazil pur
+Rojhan|Rajanpur|PB|rojhan city
+Mangrotha|Taunsa|PB|mangrotha east
+Vehova|Taunsa|PB|vehoa
+Kunri|Umerkot|SD|kunri city
+Samaro|Umerkot|SD|samaro city
+Pithoro|Umerkot|SD|pithoro city
+Khipro|Sanghar|SD|khipro city
+Sinjhoro|Sanghar|SD|sinjhoro city
+Jhol|Sanghar|SD|jhol city
+Digri|Mirpur Khas|SD|digri city
+Jhuddo|Mirpur Khas|SD|jhudo
+Kot Ghulam Muhammad|Mirpur Khas|SD|kot ghulam mohammad
+Qasimabad|Hyderabad|SD|qasim abad
+Latifabad|Hyderabad|SD|latif abad
+Tando Jam|Hyderabad|SD|tandojam
+Bhit Shah|Matiari|SD|bhitshah
+Bhan Saeedabad|Jamshoro|SD|bhan syedabad
+Manjhand|Jamshoro|SD|manjhand city
+Johi|Dadu|SD|johi city
+Khairpur Nathan Shah|Dadu|SD|kns,k.n shah
+Radhan|Dadu|SD|radhan station
+Kandiaro|Naushahro Feroze|SD|kandiaro city
+Bhiria|Naushahro Feroze|SD|bhiria road,bhiria city
+Mehrabpur|Naushahro Feroze|SD|mehrab pur
+Faiz Ganj|Khairpur|SD|faizgunj,faiz gunj
+Thari Mirwah|Khairpur|SD|thari mirwah city
+Kingri|Khairpur|SD|kingri city
+Sobho Dero|Khairpur|SD|sobhodero
+Therhi|Khairpur|SD|therhi city
+Ranipur|Khairpur|SD|rani pur
+Mian Jo Goth|Shikarpur|SD|mian jo goth city
+Lakhi|Shikarpur|SD|lakhi city
+Garhi Khairo|Jacobabad|SD|garhi khero
+Naudero|Larkana|SD|naundero
+Bakrani|Larkana|SD|bakrani city
+Warah|Qambar Shahdadkot|SD|warah city
+Golarchi|Badin|SD|shaheed fazil rahu
+Tando Bago|Badin|SD|tando bago city
+Diplo|Tharparkar|SD|diplo city
+Chachro|Tharparkar|SD|chachro city
+Islamkot|Tharparkar|SD|islam kot
+Jati|Sujawal|SD|jati city
+Gharo|Thatta|SD|gharo city
+Mirpur Sakro|Thatta|SD|mirpur sakro city
+Keti Bandar|Thatta|SD|keti bander
+Khangarh|Ghotki|SD|khan garh
+Shinkiari|Mansehra|KP|shinkiyari
+Dargai|Malakand|KP|dargai city
+Thana|Malakand|KP|thana malakand
+Sakhakot|Malakand|KP|sakha kot
+Odigram|Swat|KP|odigram city
+Charbagh|Swat|KP|char bagh
+Madyan|Swat|KP|madian
+Kalam|Swat|KP|kalam swat
+Barikot|Swat|KP|bari kot
+Munda|Lower Dir|KP|munda city
+Samarbagh|Lower Dir|KP|samar bagh
+Maidan|Lower Dir|KP|maidan dir
+Darora|Upper Dir|KP|darora city
+Wari|Upper Dir|KP|wari city
+Sheringal|Upper Dir|KP|sheringal city
+Lahor|Swabi|KP|lahor swabi
+Zaida|Swabi|KP|zaida city
+Thandkoi|Swabi|KP|thand koi
+Shewa Adda|Swabi|KP|shewa
+Shabqadar|Charsadda|KP|shab qadar
+Umarzai|Charsadda|KP|umerzai
+Prang|Charsadda|KP|parang
+Utmanzai|Charsadda|KP|utman zai
+Jehangira|Nowshera|KP|jahangira
+Akora Khattak|Nowshera|KP|akora
+Cherat|Nowshera|KP|cherat cantt
+Daudzai|Peshawar|KP|daud zai
+Badaber|Peshawar|KP|badhber
+Darra Adam Khel|Kohat|KP|darra
+Lachi|Kohat|KP|lachi city
+Takht-e-Nasrati|Karak|KP|takht nasrati
+Banda Daud Shah|Karak|KP|banda daud shah city
+Latambar|Karak|KP|latamber
+Domel|Bannu|KP|domail
+Serai Naurang|Lakki Marwat|KP|sarai naurang,naurang
+Daraban|Dera Ismail Khan|KP|daraban kalan
+Paroa|Dera Ismail Khan|KP|prova,parova
+Hattar|Haripur|KP|hattar industrial estate
+Ghazi|Haripur|KP|ghazi city
+Tarbela|Haripur|KP|tarbela dam
+Khalabat|Haripur|KP|khalabat township
+Nathia Gali|Abbottabad|KP|nathiagali
+Kakul|Abbottabad|KP|kakul city
+Qalandarabad|Abbottabad|KP|qalandar abad
+Garhi Habibullah|Mansehra|KP|garhi habib ullah
+Kaghan|Mansehra|KP|kaghan valley
+Naran|Mansehra|KP|naran city
+Pattan|Lower Kohistan|KP|patan
+Dasu|Upper Kohistan|KP|dassu
+Mastuj|Upper Chitral|KP|mastuj city
+Booni|Upper Chitral|KP|buni
+Drosh|Lower Chitral|KP|drosh city
+Mir Ali|North Waziristan|KP|mirali
+Razmak|North Waziristan|KP|razmak city
+Sui|Dera Bugti|BL|sui town
+Dera Bugti|Dera Bugti|BL|dera bugti city
+Kohlu|Kohlu|BL|kohlu city
+Barkhan|Barkhan|BL|barkhan city
+Duki|Duki|BL|duki city
+Ziarat|Ziarat|BL|ziarat city
+Mach|Kachhi|BL|mach city
+Dhadar|Kachhi|BL|dhadar city
+Bela|Lasbela|BL|bela city
+Uthal|Lasbela|BL|uthal city
+Ormara|Gwadar|BL|ormara city
+Jiwani|Gwadar|BL|jiwani city
+Kharan|Kharan|BL|kharan city
+Washuk|Washuk|BL|washuk city
+Awaran|Awaran|BL|awaran city
+Surab|Surab|BL|surab city
+Khanozai|Karezat|BL|khanozai city
+Taftan|Chagai|BL|taftan city
+Danyore|Gilgit|GB|danyor
+Shigar|Shigar|GB|shigar city
+Gupis|Ghizer|GB|gupis city
+Islamgarh|Mirpur|AJK|islam garh
+Chakswari|Mirpur|AJK|chak swari
+Samahni|Bhimber|AJK|samahni city
+Barnala|Bhimber|AJK|barnala city
+Khuiratta|Kotli|AJK|khoi ratta
+Sehnsa|Kotli|AJK|sehnsa city
+Hajira|Poonch|AJK|hajira city
+Abbaspur|Poonch|AJK|abbas pur
+Dhirkot|Bagh|AJK|dhir kot
+Leepa|Hattian Bala|AJK|lipa
+Sharda|Neelum|AJK|sharda city
+Tatta Pani|Kotli|AJK|tattapani
