@@ -92,7 +92,7 @@ See `SCHEMA.md`. Key metric: **admin_exact**, which means city, tehsil, district
 
 ## Run it locally
 
-Download the GGUF from Hugging Face (link in the model card) and serve it with llama.cpp:
+Download the GGUF from Hugging Face (https://huggingface.co/AbdulRahmanAzam/pakaddress-qwen3-1.7b-gguf) and serve it with llama.cpp:
 
 ```bash
 llama-server -m pakaddress-qwen3-1.7b-Q4_K_M.gguf --port 8080 -c 2048 --jinja --temp 0

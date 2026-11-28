@@ -31,12 +31,12 @@ The whole pipeline (base models, rule baseline, training, every score, GGUF expo
 ## Run it locally
 
 ```bash
-# 1. get the model (TODO_HF_URL)
-huggingface-cli download TODO_HF_REPO pakaddress-qwen3-1.7b-Q4_K_M.gguf --local-dir .
+# 1. get the model (https://huggingface.co/AbdulRahmanAzam/pakaddress-qwen3-1.7b-gguf)
+hf download AbdulRahmanAzam/pakaddress-qwen3-1.7b-gguf pakaddress-qwen3-1.7b-Q4_K_M.gguf --local-dir .
 # 2. serve it with llama.cpp (CPU is fine)
 llama-server -m pakaddress-qwen3-1.7b-Q4_K_M.gguf --port 8080 -c 2048 --jinja --temp 0
 # 3. web app, Node 18+, no npm install
-git clone TODO_REPO_URL && cd pakaddress && node app/server.js   # http://127.0.0.1:3000
+git clone https://github.com/AbdulRahmanAzam/pakaddress && cd pakaddress && node app/server.js   # http://127.0.0.1:3000
 # score it on the real test set and time it on your machine
 python scripts/eval_local.py --set test_real --label my-laptop
 ```
@@ -77,6 +77,6 @@ Limitation: rare villages with no district in the text can still get a wrong or 
 
 ## Team
 
-- Abdul Rahman Azam (TODO_GITHUB_USERNAME)
+- Abdul Rahman Azam (AbdulRahmanAzam)
 
 Credits: Qwen team (Qwen3), Unsloth, llama.cpp, Kaggle, GeoNames, Wikipedia, pk-address-parser, Gufhtugu Publications dataset, sabbi5 Urdu/Roman Urdu address templates.

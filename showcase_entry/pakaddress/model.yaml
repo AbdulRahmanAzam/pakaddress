@@ -3,7 +3,7 @@ slug: pakaddress
 event: qwen-local-hackathon-2026
 members:
 - name: Abdul Rahman Azam
-  github: TODO_GITHUB_USERNAME
+  github: AbdulRahmanAzam
 one_liner: Qwen3-1.7B fine-tune that turns messy Pakistani addresses (English, Roman Urdu, Urdu) into JSON on a laptop CPU.
 base_model: Qwen/Qwen3-1.7B
 training_tool: unsloth
@@ -12,13 +12,13 @@ method: lora
 dataset:
   description: 16,971 synthetic chat examples built from public gazetteers (Wikipedia tehsil tables, GeoNames, curated towns) with typos, Roman Urdu and Urdu script; labels exact by construction. Evaluated on 317 real customer-typed addresses from the Gufhtugu order dataset, hand-labeled and never used for training or tuning.
   size: 16971
-  link: TODO_REPO_URL
-model_link: TODO_HF_URL
+  link: https://github.com/AbdulRahmanAzam/pakaddress
+model_link: https://huggingface.co/AbdulRahmanAzam/pakaddress-qwen3-1.7b-gguf
 quantization: GGUF Q4_K_M
 runtime: llama.cpp
 hardware_tested: Intel Core i5-12450H laptop CPU, 8 threads, no GPU
-demo_video: TODO_LINKEDIN_POST_URL
-repo_link: TODO_REPO_URL
+demo_video: https://www.linkedin.com/posts/TODO
+repo_link: https://github.com/AbdulRahmanAzam/pakaddress
 before_after:
   prompt: City Warburton DIST nenkana saab
   base_output: '{"house": null, "street": null, "area": null, "city": "Warburton", "tehsil": "Nenkana", "district": "Nenkana", "province": null}'
