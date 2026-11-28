@@ -17,7 +17,7 @@ model_link: https://huggingface.co/AbdulRahmanAzam/pakaddress-qwen3-1.7b-gguf
 quantization: GGUF Q4_K_M
 runtime: llama.cpp
 hardware_tested: Intel Core i5-12450H laptop CPU, 8 threads, no GPU
-demo_video: https://www.linkedin.com/posts/TODO
+demo_video: https://www.linkedin.com/feed/update/urn:li:activity:7532502992575619072/
 repo_link: https://github.com/AbdulRahmanAzam/pakaddress
 before_after:
   prompt: City Warburton DIST nenkana saab
