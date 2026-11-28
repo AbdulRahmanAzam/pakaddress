@@ -31,7 +31,7 @@ Other sets (admin_exact): dev_real (119 real) base 20.2, 4B 22.7, PakAddress 68.
 
 **Laptop:** Intel i5-12450H, CPU only, 8 threads, llama.cpp b12816: mean 2.46 s per address (p95 3.0 s), 24.3 tokens/s, 1.06 GB private RAM, 100% valid JSON. Raw outputs: `results/laptop_v3_test_real.json`.
 
-**How the final model was chosen:** two Kaggle runs (2 and 3 epochs) on the same data. The 3-epoch run won on dev_real model-only admin_exact (68.9 vs 66.4); test_real was not used for the choice. Both runs' full score tables are in `results/`. An earlier version (v2) scored 67.2 on test_real; its errors on dev_real (not test) guided the v3 data changes.
+**How the final model was chosen:** three Kaggle runs (2, 3 and 4 epochs) on the same data. The 3-epoch run won on dev_real model-only admin_exact (68.9 vs 66.4 and 65.5); test_real was not used for the choice. The 4-epoch run later turned out higher on test_real (74.8 vs 71.6), but we kept the model the dev rule picked. Both runs' full score tables are in `results/`. An earlier version (v2) scored 67.2 on test_real; its errors on dev_real (not test) guided the v3 data changes.
 
 The gazetteer check is a rule step (snap a misspelled known town, fix a contradicting district, set province from district). It is optional and reported separately; the model-only rows are the headline.
 
@@ -57,7 +57,7 @@ The output also flags addresses that cannot be shipped yet (no city, or only "Ka
 | --- | --- |
 | `notebooks/pakaddress_kaggle.ipynb` | End-to-end Kaggle notebook: data checks, base models, training, every score, GGUF export, GGUF scoring |
 | `notebooks/pakaddress_results.ipynb` | Re-scores every saved raw output (Kaggle and laptop) with the frozen scorer, checks data hashes and train/test overlap; runs in seconds, no GPU |
-| `results/` | Raw outputs and score tables of the final runs (Kaggle 2- and 3-epoch runs, laptop) |
+| `results/` | Raw outputs and score tables of the final runs (Kaggle 2-, 3- and 4-epoch runs, laptop) |
 | `SCHEMA.md` | Output schema and scoring rubric, frozen before training |
 | `data/test_real.jsonl` | 317 real customer-typed addresses, hand-labeled (final test) |
 | `data/dev_real.jsonl` | 119 more real addresses, hand-labeled (only for choosing settings) |
