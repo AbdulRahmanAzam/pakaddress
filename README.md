@@ -31,7 +31,7 @@ Other sets (admin_exact): dev_real (119 real) base 20.2, 4B 22.7, PakAddress 68.
 
 **Laptop:** Intel i5-12450H, CPU only, 8 threads, llama.cpp b12816: mean 2.46 s per address (p95 3.0 s), 24.3 tokens/s, 1.06 GB private RAM, 100% valid JSON. Raw outputs: `results/laptop_v3_test_real.json`.
 
-**How the final model was chosen:** three Kaggle runs (2, 3 and 4 epochs) on the same data. The 3-epoch run won on dev_real model-only admin_exact (68.9 vs 66.4 and 65.5); test_real was not used for the choice. The 4-epoch run later turned out higher on test_real (74.8 vs 71.6), but we kept the model the dev rule picked. Both runs' full score tables are in `results/`. An earlier version (v2) scored 67.2 on test_real; its errors on dev_real (not test) guided the v3 data changes.
+**How the final model was chosen:** three Kaggle runs (2, 3 and 4 epochs) on the same data. The 3-epoch run won on dev_real model-only admin_exact (68.9 vs 66.4 and 65.5); test_real was not used for the choice. The 4-epoch run later turned out higher on test_real (74.8 vs 71.6), but we kept the model the dev rule picked. A Qwen3-4B LoRA run (2 epochs) scored higher on GPU (dev_real 70.6, test_real 76.3) but ran out of GPU memory before its adapter was saved, so there is no 4B model to ship; at about 2.5 GB it would also be slower on a laptop. Its score lines are in `results/kaggle_v4_4b_log_scores.txt`. Both runs' full score tables are in `results/`. An earlier version (v2) scored 67.2 on test_real; its errors on dev_real (not test) guided the v3 data changes.
 
 The gazetteer check is a rule step (snap a misspelled known town, fix a contradicting district, set province from district). It is optional and reported separately; the model-only rows are the headline.
 

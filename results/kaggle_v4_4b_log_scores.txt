@@ -1,0 +1,22 @@
+Qwen3-4B LoRA run (2 epochs), score lines from the Kaggle log. The run hit CUDA OOM while scoring test_synth, before the adapter was saved, so no 4B model was exported.
+
+rule-parser test_real admin_exact 0.032 city 0.069
+rule-parser dev_real admin_exact 0.059 city 0.084
+rule-parser test_synth admin_exact 0.002 city 0.042
+Qwen3-4B base test_real
+  admin_exact 0.243  city 0.637  district 0.609  province 0.789  all_exact 0.132  valid_json 1.000
+Qwen3-4B base dev_real
+  admin_exact 0.227  city 0.513  district 0.504  province 0.689  all_exact 0.092  valid_json 1.000
+Qwen3-1.7B base test_real
+  admin_exact 0.186  city 0.508  district 0.502  province 0.511  all_exact 0.095  valid_json 1.000
+Qwen3-1.7B base dev_real
+  admin_exact 0.202  city 0.378  district 0.454  province 0.546  all_exact 0.050  valid_json 1.000
+Qwen3-1.7B base test_synth
+  admin_exact 0.122  city 0.369  district 0.476  province 0.461  all_exact 0.030  valid_json 1.000
+PakAddress 4B (LoRA) test_real
+  admin_exact 0.763  city 0.830  district 0.883  province 0.937  all_exact 0.694  valid_json 1.000
+PakAddress 4B (LoRA) dev_real
+  admin_exact 0.706  city 0.782  district 0.882  province 0.924  all_exact 0.664  valid_json 1.000
+PakAddress 4B (LoRA) test_synth
+OutOfMemoryError: CUDA out of memory. Tried to allocate 28.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 8.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 14.09 GiB is allocated by PyTorch, and 290.92 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+OutOfMemoryError: CUDA out of memory. Tried to allocate 16.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 8.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 14.09 GiB is allocated by PyTorch, and 290.92 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
