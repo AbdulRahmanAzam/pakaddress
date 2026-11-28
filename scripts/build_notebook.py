@@ -70,7 +70,7 @@ CFG = dict(
     big_base_model='unsloth/Qwen3-4B',
     max_seq_length=512,
     lora_r=32, lora_alpha=32, lora_dropout=0.0,
-    learning_rate=2e-4, epochs=int(os.environ.get('PAK_EPOCHS', '__EPOCHS__')), batch_size=16, grad_accum=1, warmup_ratio=0.03,
+    learning_rate=2e-4, epochs=int(os.environ.get('PAK_EPOCHS', '3')), batch_size=16, grad_accum=1, warmup_ratio=0.03,
     weight_decay=0.01, scheduler='cosine', seed=3407,
     max_new_tokens=160, eval_batch_size=48,
 )
