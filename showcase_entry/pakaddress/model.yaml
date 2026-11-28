@@ -4,7 +4,7 @@ event: qwen-local-hackathon-2026
 members:
 - name: Abdul Rahman Azam
   github: TODO_GITHUB_USERNAME
-one_liner: Fine-tuned Qwen3-1.7B that turns messy Pakistani delivery addresses (English, Roman Urdu, Urdu) into clean JSON with city, tehsil, district and province, offline on a laptop CPU.
+one_liner: Qwen3-1.7B fine-tune that turns messy Pakistani addresses (English, Roman Urdu, Urdu) into JSON on a laptop CPU.
 base_model: Qwen/Qwen3-1.7B
 training_tool: unsloth
 training_platform: kaggle
